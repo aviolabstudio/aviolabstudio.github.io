@@ -9,7 +9,14 @@
 <link rel="canonical" href="https://aviolabstudio.github.io/">
 <meta property="og:title" content="AvioLab Studio">
 <meta property="og:description" content="App per chi vola e per chi impara a volare.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23071a3a'/%3E%3Cpath d='M29 33c-7-5-15-6-23-4 3 1 6 2 8 4-3 0-5 0-7 1 3 1 6 2 8 3-2 0-4 1-5 2 4 0 8 0 12 1 3 0 5 0 7-1zM35 33c7-5 15-6 23-4-3 1-6 2-8 4 3 0 5 0 7 1-3 1-6 2-8 3 2 0 4 1 5 2-4 0-8 0-12 1-3 0-5 0-7-1z' fill='%23d9b25c'/%3E%3Ccircle cx='32' cy='34' r='6' fill='%23f3d58c'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://aviolabstudio.github.io/">
+<meta property="og:image" content="https://aviolabstudio.github.io/img/anteprima.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/icon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Saira:ital,wght@0,600;0,700;0,800;1,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -39,7 +46,7 @@ header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rg
 body:before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--sky);z-index:21}
 header .in{display:flex;align-items:center;gap:18px;min-height:68px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;font-family:Saira,sans-serif;font-weight:800;font-style:italic;font-size:20px;line-height:1}
-.brand svg{width:42px;height:42px;flex:none}
+.brand img{width:46px;height:46px;flex:none}
 .brand small{display:block;font-size:12px;font-style:normal;font-weight:600;color:var(--gold);letter-spacing:.02em;margin-top:3px}
 nav.menu{display:flex;gap:4px;margin-left:auto}
 nav.menu a{color:#dbe6f3;text-decoration:none;font-weight:600;font-size:15px;padding:10px 12px;border-radius:10px;min-height:44px;display:flex;align-items:center}
@@ -51,7 +58,7 @@ nav.menu a:hover{background:rgba(255,255,255,.08)}
 .hero h1 span{display:block;color:var(--gold2)}
 .hero .lead{color:#e1ecf8}
 .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.patch{width:100%;max-width:360px;margin:0 auto;filter:drop-shadow(0 24px 40px rgba(0,0,0,.45))}
+.patch{width:100%;max-width:360px;height:auto;margin:0 auto;border-radius:32px;box-shadow:0 24px 50px rgba(0,0,0,.4)}
 @media(max-width:860px){.hero .in{grid-template-columns:minmax(0,1fr)}.patch{max-width:260px}}
 
 .apps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:44px}
@@ -94,24 +101,9 @@ footer .links a{color:#dbe6f3;text-decoration:none;min-height:36px;display:inlin
 </head>
 <body>
 
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
- <defs>
-  <linearGradient id="pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14498f"/><stop offset="1" stop-color="#071a3a"/></linearGradient>
-  <linearGradient id="pw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbe7ad"/><stop offset=".55" stop-color="#d9b25c"/><stop offset="1" stop-color="#9c7426"/></linearGradient>
-  <symbol id="wings" viewBox="0 0 300 300">
-   <g fill="url(#pw)" stroke="#6e4f15" stroke-width="1.2">
-    <path d="M132 150c-30-20-68-24-104-18 14 6 26 10 36 16-12 0-22 2-30 5 14 3 26 7 35 12-9 1-17 4-22 7 17 0 35 0 53 3 13 1 23-1 32-5z"/>
-    <path d="M168 150c30-20 68-24 104-18-14 6-26 10-36 16 12 0 22 2 30 5-14 3-26 7-35 12 9 1 17 4 22 7-17 0-35 0-53 3-13 1-23-1-32-5z"/>
-   </g>
-   <circle cx="150" cy="152" r="22" fill="#071a3a" stroke="#fbe7ad" stroke-width="3"/>
-   <path d="M150 138c1.4 0 1.8 2.3 1.8 4.8v4.1l10.2 2.1v3l-10.2-1v6.2l3.7 2.1v2.3l-5.5-1.1-5.5 1.1v-2.3l3.7-2.1v-6.2l-10.2 1v-3l10.2-2.1v-4.1c0-2.5.4-4.8 1.8-4.8z" fill="#fbe7ad"/>
-  </symbol>
- </defs>
-</svg>
-
 <header>
  <div class="in">
-  <a class="brand" href="#top"><svg viewBox="0 0 300 300" aria-hidden="true"><circle cx="150" cy="150" r="146" fill="url(#pg)" stroke="#d9b25c" stroke-width="8"/><use href="#wings" transform="translate(-45 -48) scale(1.3)"/></svg><span>AvioLab Studio<small>App per chi vola</small></span></a>
+  <a class="brand" href="#top"><img src="img/marchio.webp" alt="" width="46" height="46"><span>AvioLab Studio<small>App per chi vola</small></span></a>
   <nav class="menu" aria-label="Sezioni">
    <a href="#app">Le nostre app</a><a href="#studio">Lo studio</a><a href="#contatti">Contatti</a>
   </nav>
@@ -145,14 +137,7 @@ footer .links a{color:#dbe6f3;text-decoration:none;min-height:36px;display:inlin
     <a class="btn line" href="mailto:aviolabstudio@gmail.com">Scrivici</a>
    </div>
   </div>
-  <svg class="patch" viewBox="0 0 300 300" role="img" aria-label="Distintivo AvioLab Studio con ali dorate">
-   <circle cx="150" cy="150" r="140" fill="url(#pg)" stroke="#d9b25c" stroke-width="6"/>
-   <circle cx="150" cy="150" r="124" fill="none" stroke="rgba(251,231,173,.5)" stroke-width="2" stroke-dasharray="3 7"/>
-   <use href="#wings"/>
-   <text x="150" y="96" fill="#fbe7ad" font-family="Saira,sans-serif" font-style="italic" font-weight="800" font-size="34" text-anchor="middle">AVIOLAB</text>
-   <text x="150" y="222" fill="#cfe0f3" font-family="Saira,sans-serif" font-weight="700" font-size="20" text-anchor="middle" letter-spacing="5">STUDIO</text>
-   <path d="M108 238h28v8h-28z" fill="#1d9a52"/><path d="M136 238h28v8h-28z" fill="#fff"/><path d="M164 238h28v8h-28z" fill="#d8343c"/>
-  </svg>
+  <img class="patch" src="img/logo.webp" alt="Logo di AvioLab Studio" width="720" height="720">
  </div>
 </section>
 
