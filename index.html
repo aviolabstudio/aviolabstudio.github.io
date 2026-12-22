@@ -52,7 +52,7 @@ nav.menu{display:flex;gap:4px;margin-left:auto}
 nav.menu a{color:#dbe6f3;text-decoration:none;font-weight:600;font-size:15px;padding:10px 12px;border-radius:10px;min-height:44px;display:flex;align-items:center}
 nav.menu a:hover{background:rgba(255,255,255,.08)}
 
-.hero{position:relative;overflow:hidden;padding-bottom:clamp(170px,20vw,280px);background:linear-gradient(180deg,#0a3a86 0%,#1663bf 50%,#5aa6e6 78%,#0b2a5c 78.2%,var(--sky) 100%)}
+.hero{position:relative;overflow:hidden;padding-bottom:clamp(170px,20vw,280px);background:linear-gradient(180deg,#0a3a86 0%,#1663bf 50%,#5aa6e6 78%)}
 .hero .scene{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .hero .in{position:relative;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(28px,5vw,70px);align-items:center}
 .hero h1 span{display:block;color:var(--gold2)}
@@ -111,18 +111,20 @@ footer .links a{color:#dbe6f3;text-decoration:none;min-height:36px;display:inlin
 </header>
 
 <section class="hero band" id="top">
- <svg class="scene" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+ <svg class="scene" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
   <defs>
    <linearGradient id="m1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fb4e3"/><stop offset="1" stop-color="#3f7fc4"/></linearGradient>
    <linearGradient id="m2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c63a8"/><stop offset="1" stop-color="#143f7c"/></linearGradient>
+   <linearGradient id="gr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b2a5c"/><stop offset="1" stop-color="#071a3a"/></linearGradient>
    <linearGradient id="cl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#d6e7f7"/></linearGradient>
   </defs>
   <g fill="url(#cl)" opacity=".9">
-   <path d="M-20 640c40-30 90-34 120-14 20-40 80-50 112-20 30-26 86-20 100 18 40-6 70 10 74 36H-20z"/>
+   <path transform="translate(-200 0)" d="M-20 640c40-30 90-34 120-14 20-40 80-50 112-20 30-26 86-20 100 18 40-6 70 10 74 36H-20z"/>
    <path d="M1000 660c30-22 70-24 94-8 18-30 66-36 92-12 26-18 66-12 78 16 34-4 58 10 60 30H1000z" opacity=".85"/>
   </g>
   <path d="M0 702 L140 640 L250 680 L380 610 L520 680 L640 636 L780 690 L900 630 L1040 686 L1180 640 L1320 690 L1440 650 V740 H0Z" fill="url(#m1)"/>
   <path d="M0 730 L180 690 L330 730 L470 680 L640 732 L820 692 L980 734 L1150 695 L1310 730 L1440 704 V760 H0Z" fill="url(#m2)"/>
+  <path d="M0 758H1440V901H0Z" fill="url(#gr)"/>
   <path d="M-40 840 C300 760 620 660 980 530 C1150 470 1300 390 1480 290" fill="none" stroke="#1d9a52" stroke-width="14" stroke-linecap="round" opacity=".9"/>
   <path d="M-40 858 C300 778 620 678 980 548 C1150 488 1300 408 1480 308" fill="none" stroke="#fff" stroke-width="14" stroke-linecap="round" opacity=".92"/>
   <path d="M-40 876 C300 796 620 696 980 566 C1150 506 1300 426 1480 326" fill="none" stroke="#d8343c" stroke-width="14" stroke-linecap="round" opacity=".9"/>
@@ -131,7 +133,7 @@ footer .links a{color:#dbe6f3;text-decoration:none;min-height:36px;display:inlin
   <div>
    <div class="kicker">Studio indipendente italiano</div>
    <h1>App per il volo<span>da diporto e sportivo.</span></h1>
-   <p class="lead">La prima app serve a studiare la teoria per l'attestato VDS. La seconda, a cui stiamo lavorando, mette in fila i controlli da fare prima di un volo: centraggio, carburante, pista e meteo.</p>
+   <p class="lead">Create per chi vola per passione, come noi.</p>
    <div class="cta">
     <a class="btn gold" href="#app">Vedi le app</a>
     <a class="btn line" href="mailto:aviolabstudio@gmail.com">Scrivici</a>
