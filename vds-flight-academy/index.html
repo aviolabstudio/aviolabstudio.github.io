@@ -273,8 +273,8 @@ footer .links a{color:#dbe6f3;text-decoration:none;min-height:36px;display:inlin
  <div class="in">
   <div class="kicker">Esami</div>
   <h2>È fatta per l'esame italiano.</h2>
-  <p class="lead">Si può usare anche in spagnolo, tedesco e inglese. Le domande, le lezioni e il glossario sono tradotti, e le regole che valgono solo in Italia in quelle lingue non compaiono.</p>
-  <p class="scope"><b>Prima di scaricarla:</b> le materie e le 881 domande di base seguono l'attestato VDS italiano. Se ti prepari per l'esame di un altro paese, usala per ripassare la teoria e controlla con la tua scuola che cosa chiedono lì.</p>
+  <p class="lead">Si può usare anche in spagnolo, tedesco e inglese. In quelle lingue trovi 890 domande tradotte, le lezioni e il glossario, senza le regole che valgono solo in Italia. Ogni paese ha poi la sua simulazione.</p>
+  <p class="scope"><b>Prima di scaricarla:</b> le materie e le 881 domande di base seguono l'attestato VDS italiano. Se ti prepari per l'esame di un altro paese, l'app ti serve per esercitarti: controlla con la tua scuola che cosa chiedono lì.</p>
   <div class="exams" id="exams"></div>
   <h3 style="margin-top:56px;color:var(--pink)">Le nove materie dell'attestato VDS</h3>
   <div class="subj" id="subj"></div>
@@ -286,7 +286,7 @@ footer .links a{color:#dbe6f3;text-decoration:none;min-height:36px;display:inlin
   <div>
    <div class="kicker">Simulazione d'esame italiana</div>
    <h2>70 domande, 7 errori al massimo.</h2>
-   <p class="lead">Le domande sono prese dalle nove materie in proporzione e il tempo scorre sullo schermo. Il risultato lo vedi solo alla fine.</p>
+   <p class="lead">Le domande sono prese dalle nove materie in proporzione e il tempo scorre sullo schermo. Il risultato lo vedi solo alla fine. Per gli altri paesi la prova è diversa.</p>
    <div class="steps">
     <div><b>1</b><span>Leggi la lezione e fai le domande di quella materia.</span></div>
     <div><b>2</b><span>Continua con l'allenamento: prima arrivano le domande mai viste, poi quelle sbagliate.</span></div>
@@ -415,11 +415,11 @@ const flag={
  us:'<rect width="3" height="2" fill="#fff"/><g fill="#b22234">'+[0,2,4,6,8,10,12].map(i=>`<rect y="${i*2/13}" width="3" height="${2/13}"/>`).join('')+'</g><rect width="1.3" height="1.077" fill="#3c3b6e"/>'
 };
 const E=[
- ['it','Attestato VDS','Italia','881','domande di base','ok','Con simulazione','70 domande a tempo; con quelle in più, in italiano l\'app ne ha 929'],
- ['es','Licencia ULM','Spagna','19','domande nuove sulle leggi spagnole','ok','Con simulazione','in spagnolo ci sono anche le domande tradotte, le lezioni e il glossario'],
- ['us','Sport Pilot','Stati Uniti','40','domande per ogni simulazione','ok','Con simulazione','in inglese ci sono anche le domande tradotte, le lezioni e il glossario'],
- ['de','UL-Lizenz','Germania','890','domande tradotte in tedesco','pr','Per ripassare','con le lezioni e il glossario'],
- ['uk','NPPL Microlight','Regno Unito','890','domande tradotte in inglese','pr','Per ripassare','con le lezioni e il glossario']
+ ['it','Attestato VDS','Italia','70','domande a tempo','ok','L\'esame principale','al massimo 7 errori; per studiare, in italiano ci sono 929 domande'],
+ ['es','Licencia ULM','Spagna','80','domande in 100 minuti','ok','Con simulazione','al massimo 20 errori; dentro ci sono anche domande sulle leggi spagnole'],
+ ['us','Sport Pilot','Stati Uniti','40','domande in 120 minuti','ok','Con simulazione','cambiano a ogni prova, prese da 79 domande d\'esempio'],
+ ['de','UL-Lizenz','Germania','6','prove, una per materia','ok','Con simulazione','40 domande per prova; si passa con il 75%'],
+ ['uk','NPPL Microlight','Regno Unito','5','prove separate','ok','Con simulazione','da 15 a 55 domande per prova; si passa con il 75%']
 ];
 document.getElementById('exams').innerHTML=E.map(e=>`<div class="ex"><div class="flag"><svg viewBox="0 0 3 2" preserveAspectRatio="none">${flag[e[0]]}</svg></div><div><h3>${e[1]}</h3><small>${e[2]}</small></div><div class="n">${e[3]}<span>${e[4]}</span></div><div class="tag"><b class="${e[5]}">${e[6]}</b><br>${e[7]}</div></div>`).join('');
 
@@ -428,10 +428,10 @@ document.getElementById('subj').innerHTML=['Legislazione aeronautica','Sicurezza
 const Q=[
  ['L\'app è ufficiale?','No. Non è affiliata né approvata da alcun ente. Per l\'esame segui le indicazioni della tua scuola e le norme in vigore.'],
  ['Le domande sono quelle dell\'esame vero?','No, sono domande per studiare. In italiano le 881 di base hanno testo, risposte e spiegazioni riscritti da noi. Gli argomenti sono quelli delle nove materie, ma all\'esame le domande possono essere diverse.'],
- ['Come funziona la simulazione?','In quella italiana rispondi a 70 domande a tempo, prese dalle nove materie in proporzione. Sei promosso con al massimo 7 errori. Ogni prova resta nel diario delle simulazioni. Per la Spagna e gli Stati Uniti la simulazione è diversa: quella americana ha 40 domande.'],
+ ['Come funziona la simulazione?','In quella italiana rispondi a 70 domande a tempo, prese dalle nove materie in proporzione. Sei promosso con al massimo 7 errori, e ogni prova resta nel diario. Per Spagna, Stati Uniti, Germania e Regno Unito numero di domande e tempi sono diversi: li trovi nella sezione Esami.'],
  ['L\'app raccoglie i miei dati?','No, non raccoglie dati personali. Non serve un account, non ci sono pubblicità né tracciamento, e i progressi restano salvati solo sul tuo dispositivo.'],
  ['Funziona senza connessione?','Sì. Domande, lezioni e immagini sono dentro l\'app, quindi puoi studiare anche dove il telefono non prende.'],
- ['Posso usarla per l\'esame in un altro paese?','Per ripassare la teoria sì. In inglese, tedesco e spagnolo trovi le domande tradotte, le lezioni e il glossario. Per la Spagna ci sono anche domande sulle leggi spagnole. Quello che chiede l\'esame del tuo paese verificalo sempre con la scuola.'],
+ ['Posso usarla per l\'esame in un altro paese?','Per esercitarti sì. In inglese, tedesco e spagnolo trovi le domande tradotte, le lezioni, il glossario e la simulazione per Spagna, Germania, Regno Unito e Stati Uniti. Quello che chiede l\'esame del tuo paese verificalo sempre con la scuola.'],
  ['Sostituisce la scuola di volo?','No. Serve per studiare e ripassare. Per l\'esame e per il volo il riferimento restano il corso, l\'istruttore e i testi normativi in vigore.']
 ];
 document.getElementById('faqs').innerHTML=Q.map(q=>`<details><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join('');
