@@ -71,7 +71,7 @@ header .btn{white-space:nowrap;min-height:44px;padding:8px 16px;font-size:14.5px
 .phone:after{content:"";position:absolute;top:16px;left:50%;transform:translateX(-50%);width:28%;height:20px;border-radius:12px;background:#05070a}
 .phones .p1{right:clamp(110px,12vw,170px);top:0;z-index:2}
 .phones .p2{right:0;top:12%;transform:rotate(5deg)}
-.wings{position:absolute;left:-6%;bottom:2%;width:62%;z-index:3;filter:drop-shadow(0 10px 14px rgba(0,0,0,.5))}
+.wings{position:absolute;height:auto;left:-6%;bottom:2%;width:62%;z-index:3;filter:drop-shadow(0 10px 14px rgba(0,0,0,.5))}
 @media(max-width:860px){.hero .in{grid-template-columns:minmax(0,1fr)}.phones{height:470px;max-width:440px;margin:0 auto;width:100%}.phones .p1{right:auto;left:0}.wings{left:auto;right:0;width:52%}}
 
 /* numeri */
@@ -229,16 +229,7 @@ footer .links a{color:#dbe6f3;text-decoration:none;min-height:36px;display:inlin
   <div class="phones">
    <div class="phone p1"><img src="img/app-home.webp" alt="La home dell'app con l'indicatore Flight Readiness" loading="eager"></div>
    <div class="phone p2"><img src="img/app-risposta.webp" alt="Una domanda corretta: in verde la risposta giusta, in rosso quella sbagliata"></div>
-   <svg class="wings" viewBox="0 0 400 120" aria-hidden="true">
-    <defs><linearGradient id="gw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbe7ad"/><stop offset=".5" stop-color="#d9b25c"/><stop offset="1" stop-color="#9c7426"/></linearGradient></defs>
-    <g fill="url(#gw)" stroke="#6e4f15" stroke-width="1.5">
-     <path d="M168 58C120 30 60 22 6 28c22 8 40 14 56 22-18 0-34 2-46 6 22 4 40 10 54 16-14 2-26 6-34 10 26 0 54 0 82 4 20 2 36 0 50-6z"/>
-     <path d="M232 58c48-28 108-36 162-30-22 8-40 14-56 22 18 0 34 2 46 6-22 4-40 10-54 16 14 2 26 6 34 10-26 0-54 0-82 4-20 2-36 0-50-6z"/>
-     <circle cx="200" cy="62" r="30"/>
-    </g>
-    <circle cx="200" cy="62" r="22" fill="#0b2a5c" stroke="#fbe7ad" stroke-width="2"/>
-    <path d="M200 46c1.6 0 2 2.6 2 5.4v4.6l11.6 2.4v3.4l-11.6-1.2v7l4.2 2.4v2.6l-6.2-1.2-6.2 1.2v-2.6l4.2-2.4v-7l-11.6 1.2v-3.4l11.6-2.4v-4.6c0-2.8.4-5.4 2-5.4z" fill="#fbe7ad"/>
-   </svg>
+   <img class="wings" src="img/ali.webp" alt="" width="1100" height="278">
   </div>
  </div>
  <div class="in solo">
