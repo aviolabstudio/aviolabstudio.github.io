@@ -206,7 +206,7 @@ footer .links a{color:#dbe6f3;text-decoration:none;min-height:36px;display:inlin
   <text x="1060" y="18" fill="rgba(255,255,255,.55)" font-family="Saira,sans-serif" font-weight="800" font-size="34" text-anchor="middle">N</text>
   <path d="M1060 30l10 26h-20z" fill="rgba(255,255,255,.55)"/>
   <g fill="url(#cl)" opacity=".9">
-   <path d="M-20 600c40-30 90-34 120-14 20-40 80-50 112-20 30-26 86-20 100 18 40-6 70 10 74 36H-20z"/>
+   <path transform="translate(-200 0)" d="M-20 600c40-30 90-34 120-14 20-40 80-50 112-20 30-26 86-20 100 18 40-6 70 10 74 36H-20z"/>
    <path d="M980 630c30-22 70-24 94-8 18-30 66-36 92-12 26-18 66-12 78 16 34-4 58 10 60 30H980z" opacity=".85"/>
   </g>
   <path d="M0 662 L140 600 L250 640 L380 570 L520 640 L640 596 L780 650 L900 590 L1040 646 L1180 600 L1320 650 L1440 610 V700 H0Z" fill="url(#m1)"/>
@@ -219,16 +219,16 @@ footer .links a{color:#dbe6f3;text-decoration:none;min-height:36px;display:inlin
   <div>
    <div class="badge-logo"><img src="img/logo.webp" alt="Logo VDS Flight Academy" width="86" height="86"><b>VDS Flight Academy<small>App per iPhone e iPad</small></b></div>
    <h1>La teoria VDS<span>su iPhone e iPad.</span></h1>
-   <p class="lead">Ci sono le lezioni delle nove materie e 881 domande di carattere aeronautico. Quando te la senti provi la simulazione a tempo. Le domande che sbagli tornano più avanti, finché non le sai.</p>
+   <p class="lead">Ci sono le lezioni delle nove materie e 881 domande di carattere aeronautico. Quando te la senti provi la simulazione a tempo. Se sbagli una domanda trovi la spiegazione, e più avanti la domanda ritorna.</p>
    <div class="cta">
     <a class="btn gold" href="#scarica"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.6c0-2.5 2-3.6 2.1-3.7-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.8.9s-2-.9-3.3-.9C6.1 7 4.5 8 3.6 9.6c-1.9 3.3-.5 8.1 1.3 10.8.9 1.3 2 2.8 3.4 2.7 1.4-.1 1.9-.9 3.5-.9s2.1.9 3.5.9 2.4-1.4 3.2-2.7c1-1.5 1.4-3 1.4-3.1-.1 0-2.7-1-2.7-4.1zM14 5.1c.7-.9 1.2-2.1 1.1-3.3-1 0-2.3.7-3 1.6-.7.8-1.3 2-1.1 3.2 1.2.1 2.3-.6 3-1.5z"/></svg>App Store · in arrivo</a>
     <a class="btn line" href="#app">Guarda com'è fatta</a>
    </div>
-   <p class="note">Non è un'app ufficiale: non è affiliata né approvata da Aero Club d'Italia, ENAC o altri enti.</p>
+   <p class="note">Non è un'app ufficiale: non è affiliata né approvata da alcun ente.</p>
   </div>
   <div class="phones">
    <div class="phone p1"><img src="img/app-home.webp" alt="La home dell'app con l'indicatore Flight Readiness" loading="eager"></div>
-   <div class="phone p2"><img src="img/app-risposta.webp" alt="Una domanda corretta: in verde la risposta giusta, in rosso quella sbagliata"></div>
+   <div class="phone p2"><img src="img/app-statistiche.webp" alt="Le statistiche di studio"></div>
    <img class="wings" src="img/ali-dorate.webp" alt="" width="860" height="235">
   </div>
  </div>
@@ -237,7 +237,7 @@ footer .links a{color:#dbe6f3;text-decoration:none;min-height:36px;display:inlin
    <div><b>881</b><span>domande di carattere aeronautico</span></div>
    <div><b>9</b><span>materie, ognuna con lezione e quiz</span></div>
    <div><b>70/7</b><span>domande nella simulazione ed errori ammessi</span></div>
-   <div><b>5</b><span>esami in 4 lingue: Italia, Spagna, Germania, Regno Unito, USA</span></div>
+   <div><b>4</b><span>lingue: italiano, inglese, tedesco e spagnolo</span></div>
   </div>
  </div>
 </section>
@@ -248,20 +248,13 @@ footer .links a{color:#dbe6f3;text-decoration:none;min-height:36px;display:inlin
   <h2>Come si studia.</h2>
   <p class="lead">Leggi la lezione, fai le domande di quella materia e guardi dove sbagli. Le statistiche ti dicono quali materie sono rimaste indietro.</p>
   <div class="feat">
-   <div class="shot"><div class="phone"><img src="img/app-studio.webp" alt="La schermata Studio, con la biblioteca e l'elenco delle materie" loading="lazy"></div></div>
+   <div class="shot"><div class="phone"><img src="img/app-statistiche.webp" alt="Le statistiche di studio" loading="lazy"></div></div>
    <div>
     <h3>Lezioni, quiz e simulazione</h3>
     <ul id="flist"></ul>
    </div>
   </div>
   <div class="grid" id="tools"></div>
-  <div class="gallery" aria-label="Schermate dell'app">
-   <figure><div class="phone"><img src="img/app-home.webp" alt="La home con l'indicatore Flight Readiness" loading="lazy" width="390" height="844"></div><figcaption>La home</figcaption></figure>
-   <figure><div class="phone"><img src="img/app-quiz.webp" alt="Una domanda di Meteorologia in allenamento" loading="lazy" width="390" height="844"></div><figcaption>Una domanda di Meteorologia</figcaption></figure>
-   <figure><div class="phone"><img src="img/app-risposta.webp" alt="La correzione della domanda, con la fonte" loading="lazy" width="390" height="844"></div><figcaption>La correzione, con la fonte</figcaption></figure>
-   <figure><div class="phone"><img src="img/app-studio.webp" alt="La biblioteca e l'elenco delle materie" loading="lazy" width="390" height="844"></div><figcaption>La biblioteca e le materie</figcaption></figure>
-   <figure><div class="phone"><img src="img/app-statistiche.webp" alt="Le statistiche di studio" loading="lazy" width="390" height="844"></div><figcaption>Le statistiche</figcaption></figure>
-  </div>
  </div>
 </section>
 
@@ -272,9 +265,6 @@ footer .links a{color:#dbe6f3;text-decoration:none;min-height:36px;display:inlin
   <p class="lead">Le funzioni sono quelle dell'iPhone, cambia la disposizione. Nella home l'indicatore e le spie delle materie stanno uno accanto all'altro, e la lezione si legge di fianco agli argomenti.</p>
   <div class="tablets" aria-label="Schermate dell'app su iPad">
    <figure><div class="tablet"><img src="img/ipad-home.webp" alt="La home su iPad con le spie delle materie" loading="lazy" width="1024" height="1366"></div><figcaption>La home con le spie delle materie</figcaption></figure>
-   <figure><div class="tablet"><img src="img/ipad-studio.webp" alt="La lezione di Legislazione aeronautica su iPad" loading="lazy" width="1024" height="1366"></div><figcaption>La lezione di Legislazione</figcaption></figure>
-   <figure><div class="tablet"><img src="img/ipad-quiz.webp" alt="Una domanda di Aerotecnica su iPad" loading="lazy" width="1024" height="1366"></div><figcaption>Una domanda di Aerotecnica</figcaption></figure>
-   <figure><div class="tablet"><img src="img/ipad-risposta.webp" alt="La stessa domanda corretta, con spiegazione e fonte" loading="lazy" width="1024" height="1366"></div><figcaption>La stessa domanda, corretta</figcaption></figure>
   </div>
  </div>
 </section>
@@ -283,8 +273,8 @@ footer .links a{color:#dbe6f3;text-decoration:none;min-height:36px;display:inlin
  <div class="in">
   <div class="kicker">Esami</div>
   <h2>È fatta per l'esame italiano.</h2>
-  <p class="lead">Si può usare anche in spagnolo, tedesco e inglese. Con la lingua cambiano le domande, che si riferiscono agli esami di quei paesi.</p>
-  <p class="scope"><b>Prima di scaricarla:</b> le 881 domande e la simulazione d'esame ci sono solo per l'attestato VDS italiano. Per Spagna, Germania, Regno Unito e Stati Uniti ci sono domande per esercitarsi: qui sotto è scritto quante sono e da dove arrivano.</p>
+  <p class="lead">Si può usare anche in spagnolo, tedesco e inglese. Le domande, le lezioni e il glossario sono tradotti, e le regole che valgono solo in Italia in quelle lingue non compaiono.</p>
+  <p class="scope"><b>Prima di scaricarla:</b> le materie e le 881 domande di base seguono l'attestato VDS italiano. Se ti prepari per l'esame di un altro paese, usala per ripassare la teoria e controlla con la tua scuola che cosa chiedono lì.</p>
   <div class="exams" id="exams"></div>
   <h3 style="margin-top:56px;color:var(--pink)">Le nove materie dell'attestato VDS</h3>
   <div class="subj" id="subj"></div>
@@ -294,9 +284,9 @@ footer .links a{color:#dbe6f3;text-decoration:none;min-height:36px;display:inlin
 <section class="band" id="simulazione">
  <div class="in sim">
   <div>
-   <div class="kicker">Simulazione d'esame</div>
+   <div class="kicker">Simulazione d'esame italiana</div>
    <h2>70 domande, 7 errori al massimo.</h2>
-   <p class="lead">Le domande sono prese dalle nove materie in proporzione e il tempo scorre sullo schermo. Il risultato lo vedi solo alla fine. Le domande di esercitazione aggiuntive non entrano nella simulazione.</p>
+   <p class="lead">Le domande sono prese dalle nove materie in proporzione e il tempo scorre sullo schermo. Il risultato lo vedi solo alla fine.</p>
    <div class="steps">
     <div><b>1</b><span>Leggi la lezione e fai le domande di quella materia.</span></div>
     <div><b>2</b><span>Continua con l'allenamento: prima arrivano le domande mai viste, poi quelle sbagliate.</span></div>
@@ -375,7 +365,7 @@ footer .links a{color:#dbe6f3;text-decoration:none;min-height:36px;display:inlin
  <div class="in">
   <div>
    <a class="brand" href="#top"><img src="img/logo.webp" alt="" width="42" height="42"><span>VDS Flight Academy<small>© 2026 AvioLab Studio</small></span></a>
-   <p class="disc">VDS Flight Academy è uno strumento di studio personale e non sostituisce il corso presso una scuola VDS, l'istruttore né i testi normativi. L'app non è affiliata né approvata da alcun ente ufficiale italiano, spagnolo, britannico, statunitense o tedesco: né Aero Club d'Italia ed ENAC, né AESA, né CAA, né FAA, né DULV, DAeC o LBA. I loro nomi sono citati solo per indicare il programma d'esame e, dove specificato, la fonte delle domande.</p>
+   <p class="disc">VDS Flight Academy è uno strumento di studio personale e non sostituisce il corso presso una scuola VDS, l'istruttore né i testi normativi. Non è un'app ufficiale e non è affiliata né approvata da alcun ente.</p>
   </div>
   <div class="links">
    <a href="#app">L'app</a><a href="#esami">Esami</a><a href="#faq">Domande frequenti</a><a href="#contatti">Contatti</a><a href="../index.html">Tutte le app di AvioLab Studio</a><a href="privacy.html">Privacy</a><a href="privacy.html#termini">Termini d'uso</a>
@@ -400,7 +390,7 @@ const I={
 const svg=k=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">${I[k]}</svg>`;
 
 const F=[
- ['book','Lezioni per materia','Un riassunto della teoria con le norme di riferimento. Da lì passi alle domande della stessa materia.'],
+ ['book','Lezioni per materia','Un riassunto della teoria. Da lì passi alle domande della stessa materia.'],
  ['plane','Allenamento e quiz rapido','20 domande alla volta, a cominciare da quelle mai viste. Se hai poco tempo, il quiz rapido ne ha 10 da tutte le materie.'],
  ['clip','Simulazione d\'esame a tempo','70 domande con il tempo che scorre. Ogni prova resta nel diario, così puoi confrontarle.'],
  ['redo','Recupero degli errori','Le domande sbagliate ricompaiono a intervalli, finché non le sai.']
@@ -412,8 +402,8 @@ const T=[
  ['chart','Statistiche e pannello spie','Una spia per materia: verde se è pronta, ambra se va consolidata, rossa se è da ripassare.'],
  ['wind','Biblioteca e strumenti','Triangolo del vento, decodifica dei METAR, formule, conversioni, strumenti di bordo e un glossario.'],
  ['medal','Distintivi dorati','Se ne guadagna uno a ogni traguardo. Il primo è quello del decollo, l\'ultimo «Pronto per l\'esame».'],
- ['chat','Tutor con intelligenza artificiale','Non c\'è ancora, arriverà su iPhone. Potrai chiedergli una spiegazione o farti interrogare, e nelle risposte indicherà le fonti ufficiali.'],
- ['globe','Quattro lingue, cinque esami','Italiano, spagnolo, tedesco e inglese. Se cambi lingua cambiano anche le domande, perché ogni paese ha il suo esame.']
+ ['chat','Tutor con intelligenza artificiale','Non c\'è ancora, arriverà su iPhone. Potrai chiedergli una spiegazione o farti interrogare sugli argomenti che stai studiando.'],
+ ['globe','Quattro lingue','Italiano, inglese, tedesco e spagnolo. Sono tradotte le domande, le lezioni e il glossario.']
 ];
 document.getElementById('tools').innerHTML=T.map(t=>`<div class="card"><i>${svg(t[0])}</i><h3>${t[1]}</h3><p>${t[2]}</p></div>`).join('');
 
@@ -425,23 +415,23 @@ const flag={
  us:'<rect width="3" height="2" fill="#fff"/><g fill="#b22234">'+[0,2,4,6,8,10,12].map(i=>`<rect y="${i*2/13}" width="3" height="${2/13}"/>`).join('')+'</g><rect width="1.3" height="1.077" fill="#3c3b6e"/>'
 };
 const E=[
- ['it','Attestato VDS','Italia · Aero Club d\'Italia','881','domande','ok','Completo','di carattere aeronautico, con la simulazione d\'esame'],
- ['es','Licencia ULM','Spagna · AESA','352','domande','pr','Esercitazione','pubblicate da AESA; le risposte sono proposte da noi e vanno verificate'],
- ['de','UL-Lizenz','Germania · DULV e DAeC','240','domande','pr','Esercitazione','scritte da noi sul programma d\'esame, perché non c\'è un catalogo ufficiale libero'],
- ['uk','NPPL Microlight','Regno Unito · CAA e BMAA','150','domande','pr','Esercitazione','scritte da noi sul programma NPPL(M), perché gli esami BMAA non sono pubblici'],
- ['us','Sport Pilot','Stati Uniti · FAA','79','domande d\'esempio FAA','pr','Esercitazione','esempi pubblicati dalla FAA, con le figure; spiegazioni verificate su 14 CFR e AIM']
+ ['it','Attestato VDS','Italia','881','domande di base','ok','Con simulazione','70 domande a tempo; con quelle in più, in italiano l\'app ne ha 929'],
+ ['es','Licencia ULM','Spagna','19','domande nuove sulle leggi spagnole','ok','Con simulazione','in spagnolo ci sono anche le domande tradotte, le lezioni e il glossario'],
+ ['us','Sport Pilot','Stati Uniti','40','domande per ogni simulazione','ok','Con simulazione','in inglese ci sono anche le domande tradotte, le lezioni e il glossario'],
+ ['de','UL-Lizenz','Germania','890','domande tradotte in tedesco','pr','Per ripassare','con le lezioni e il glossario'],
+ ['uk','NPPL Microlight','Regno Unito','890','domande tradotte in inglese','pr','Per ripassare','con le lezioni e il glossario']
 ];
 document.getElementById('exams').innerHTML=E.map(e=>`<div class="ex"><div class="flag"><svg viewBox="0 0 3 2" preserveAspectRatio="none">${flag[e[0]]}</svg></div><div><h3>${e[1]}</h3><small>${e[2]}</small></div><div class="n">${e[3]}<span>${e[4]}</span></div><div class="tag"><b class="${e[5]}">${e[6]}</b><br>${e[7]}</div></div>`).join('');
 
 document.getElementById('subj').innerHTML=['Legislazione aeronautica','Sicurezza del volo','Regole dell\'aria','Navigazione aerea','Meteorologia','Aerotecnica','Tecnica di pilotaggio','Motori e impianti','Fattore umano'].map(s=>`<div>${s}</div>`).join('');
 
 const Q=[
- ['L\'app è ufficiale?','No. Non è affiliata né approvata da Aero Club d\'Italia, ENAC o dagli enti degli altri paesi. Per l\'esame fanno fede solo i materiali e le indicazioni degli enti competenti.'],
- ['Le domande sono quelle dell\'esame vero?','Non possiamo garantirlo. Per l\'attestato VDS italiano ci sono 881 domande di carattere aeronautico sulle nove materie del programma. Ce ne sono anche altre di esercitazione: nell\'app sono segnalate e non entrano nella simulazione.'],
- ['Come funziona la simulazione?','Rispondi a 70 domande a tempo, prese dalle nove materie in proporzione. Sei promosso con al massimo 7 errori. Ogni prova resta nel diario delle simulazioni.'],
+ ['L\'app è ufficiale?','No. Non è affiliata né approvata da alcun ente. Per l\'esame segui le indicazioni della tua scuola e le norme in vigore.'],
+ ['Le domande sono quelle dell\'esame vero?','No, sono domande per studiare. In italiano le 881 di base hanno testo, risposte e spiegazioni riscritti da noi. Gli argomenti sono quelli delle nove materie, ma all\'esame le domande possono essere diverse.'],
+ ['Come funziona la simulazione?','In quella italiana rispondi a 70 domande a tempo, prese dalle nove materie in proporzione. Sei promosso con al massimo 7 errori. Ogni prova resta nel diario delle simulazioni. Per la Spagna e gli Stati Uniti la simulazione è diversa: quella americana ha 40 domande.'],
  ['L\'app raccoglie i miei dati?','No, non raccoglie dati personali. Non serve un account, non ci sono pubblicità né tracciamento, e i progressi restano salvati solo sul tuo dispositivo.'],
  ['Funziona senza connessione?','Sì. Domande, lezioni e immagini sono dentro l\'app, quindi puoi studiare anche dove il telefono non prende.'],
- ['Posso usarla per l\'esame in un altro paese?','Per esercitarti sì. In spagnolo ci sono domande per la licenza ULM, in tedesco per la UL, in inglese per la NPPL Microlight britannica e lo Sport Pilot americano. Le 881 domande e la simulazione d\'esame sono solo per l\'attestato VDS italiano.'],
+ ['Posso usarla per l\'esame in un altro paese?','Per ripassare la teoria sì. In inglese, tedesco e spagnolo trovi le domande tradotte, le lezioni e il glossario. Per la Spagna ci sono anche domande sulle leggi spagnole. Quello che chiede l\'esame del tuo paese verificalo sempre con la scuola.'],
  ['Sostituisce la scuola di volo?','No. Serve per studiare e ripassare. Per l\'esame e per il volo il riferimento restano il corso, l\'istruttore e i testi normativi in vigore.']
 ];
 document.getElementById('faqs').innerHTML=Q.map(q=>`<details><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join('');
