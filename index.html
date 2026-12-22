@@ -20,10 +20,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Saira:ital,wght@0,600;0,700;0,800;1,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--sky:#071a3a;--sky2:#0b2a5c;--azz:#56b6f0;--gold:#d9b25c;--gold2:#f3d58c;--ink:#f3f7fc;--mut:#a9bdd6;--line:rgba(255,255,255,.12);--green:#1d9a52;--red:#d8343c}
+:root{color-scheme:dark;--sky:#071a3a;--sky2:#0b2a5c;--azz:#56b6f0;--gold:#d9b25c;--gold2:#f3d58c;--ink:#f3f7fc;--mut:#d3dfef;--line:rgba(255,255,255,.12);--green:#1d9a52;--red:#d8343c}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:80px}
-body{margin:0;background:var(--sky);color:var(--ink);font:16.5px/1.6 Inter,-apple-system,"Segoe UI",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+html{background:var(--sky)}
+body{margin:0;color:var(--ink);font:16.5px/1.6 Inter,-apple-system,"Segoe UI",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
 h1,h2,h3{font-family:Saira,"Arial Narrow",system-ui,sans-serif;line-height:1.05;margin:0}
 h1{font-size:clamp(40px,6.6vw,72px);font-style:italic;font-weight:800;letter-spacing:-.01em}
 h2{font-size:clamp(30px,4.2vw,46px);font-weight:800;font-style:italic}
@@ -34,13 +35,16 @@ img{max-width:100%;display:block}
 .in{max-width:1180px;margin:0 auto}
 .band{padding-block:clamp(56px,8vw,110px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
 .lead{font-size:clamp(17px,1.6vw,20px);color:var(--mut);max-width:60ch}
-.kicker{color:var(--gold);font-weight:700;font-size:15px;margin-bottom:12px;display:flex;align-items:center;gap:10px}
+.kicker{color:var(--gold2);font-weight:700;font-size:15px;margin-bottom:12px;display:flex;align-items:center;gap:10px}
 .kicker:before{content:"";width:34px;height:4px;border-radius:2px;background:linear-gradient(90deg,var(--green) 33%,#fff 33% 66%,var(--red) 66%)}
 .btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:12px 22px;border-radius:14px;font-weight:700;text-decoration:none;font-size:16px;border:1px solid transparent;transition:transform .15s}
 .btn:hover{transform:translateY(-2px)}
 .btn.gold{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#1d1503;box-shadow:0 8px 24px rgba(217,178,92,.35)}
 .btn.line{border-color:rgba(255,255,255,.35);color:#fff;background:rgba(255,255,255,.06)}
 :focus-visible{outline:3px solid var(--gold2);outline-offset:3px}
+
+.sfondo{position:fixed;inset:0 0 auto;height:100vh;height:100lvh;z-index:-1;pointer-events:none;background:radial-gradient(circle at 50% 42%,#124a9c 0%,#0b2a5c 48%,#071a3a 100%)}
+.sfondo:before{content:"";position:absolute;inset:0;background:url(img/sfondo-logo.webp) 50% 50%/min(118vh,128vw) auto no-repeat;opacity:.16}
 
 header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rgba(7,26,58,.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
 body:before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--sky);z-index:21}
@@ -52,8 +56,7 @@ nav.menu{display:flex;gap:4px;margin-left:auto}
 nav.menu a{color:#dbe6f3;text-decoration:none;font-weight:600;font-size:15px;padding:10px 12px;border-radius:10px;min-height:44px;display:flex;align-items:center}
 nav.menu a:hover{background:rgba(255,255,255,.08)}
 
-.hero{position:relative;overflow:hidden;padding-bottom:clamp(170px,20vw,280px);background:linear-gradient(180deg,#0a3a86 0%,#1663bf 50%,#5aa6e6 78%)}
-.hero .scene{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hero{position:relative;padding-bottom:clamp(64px,9vw,120px)}
 .hero .in{position:relative;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(28px,5vw,70px);align-items:center}
 .hero h1 span{display:block;color:var(--gold2)}
 .hero .lead{color:#e1ecf8}
@@ -75,11 +78,11 @@ nav.menu a:hover{background:rgba(255,255,255,.08)}
 .app li{margin:4px 0}
 .pill{display:inline-block;padding:4px 12px;border-radius:999px;font-size:13px;font-weight:700;background:#fdf0d4;color:#8a5a00;justify-self:start}
 .pill.dev{background:rgba(255,255,255,.1);color:#cfe0f3}
-.app.soon{border-style:dashed;background:rgba(255,255,255,.03)}
+.app.soon{border-style:dashed;background:rgba(8,30,70,.82)}
 
 .values{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:40px}
 @media(max-width:820px){.values{grid-template-columns:minmax(0,1fr)}}
-.val{background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:20px;padding:24px}
+.val{background:rgba(8,30,70,.82);border:1px solid var(--line);border-radius:20px;padding:24px}
 .val b{display:block;font:800 italic 22px Saira,sans-serif;color:var(--gold2);margin-bottom:6px}
 .val span{color:var(--mut);font-size:15.5px}
 
@@ -100,6 +103,7 @@ footer .links a{color:#dbe6f3;text-decoration:none;min-height:36px;display:inlin
 </style>
 </head>
 <body>
+<div class="sfondo" aria-hidden="true"></div>
 
 <header>
  <div class="in">
@@ -111,27 +115,9 @@ footer .links a{color:#dbe6f3;text-decoration:none;min-height:36px;display:inlin
 </header>
 
 <section class="hero band" id="top">
- <svg class="scene" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-  <defs>
-   <linearGradient id="m1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fb4e3"/><stop offset="1" stop-color="#3f7fc4"/></linearGradient>
-   <linearGradient id="m2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c63a8"/><stop offset="1" stop-color="#143f7c"/></linearGradient>
-   <linearGradient id="gr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b2a5c"/><stop offset="1" stop-color="#071a3a"/></linearGradient>
-   <linearGradient id="cl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#d6e7f7"/></linearGradient>
-  </defs>
-  <g fill="url(#cl)" opacity=".9">
-   <path transform="translate(-200 0)" d="M-20 640c40-30 90-34 120-14 20-40 80-50 112-20 30-26 86-20 100 18 40-6 70 10 74 36H-20z"/>
-   <path d="M1000 660c30-22 70-24 94-8 18-30 66-36 92-12 26-18 66-12 78 16 34-4 58 10 60 30H1000z" opacity=".85"/>
-  </g>
-  <path d="M0 702 L140 640 L250 680 L380 610 L520 680 L640 636 L780 690 L900 630 L1040 686 L1180 640 L1320 690 L1440 650 V740 H0Z" fill="url(#m1)"/>
-  <path d="M0 730 L180 690 L330 730 L470 680 L640 732 L820 692 L980 734 L1150 695 L1310 730 L1440 704 V760 H0Z" fill="url(#m2)"/>
-  <path d="M0 758H1440V901H0Z" fill="url(#gr)"/>
-  <path d="M-40 840 C300 760 620 660 980 530 C1150 470 1300 390 1480 290" fill="none" stroke="#1d9a52" stroke-width="14" stroke-linecap="round" opacity=".9"/>
-  <path d="M-40 858 C300 778 620 678 980 548 C1150 488 1300 408 1480 308" fill="none" stroke="#fff" stroke-width="14" stroke-linecap="round" opacity=".92"/>
-  <path d="M-40 876 C300 796 620 696 980 566 C1150 506 1300 426 1480 326" fill="none" stroke="#d8343c" stroke-width="14" stroke-linecap="round" opacity=".9"/>
- </svg>
  <div class="in">
   <div>
-   <div class="kicker">Studio indipendente italiano</div>
+   <div class="kicker">Sempre con il naso all'insù</div>
    <h1>App per il volo <span>da diporto e sportivo.</span></h1>
    <p class="lead">Create per chi vola per passione, come noi.</p>
    <div class="cta">
@@ -183,20 +169,20 @@ footer .links a{color:#dbe6f3;text-decoration:none;min-height:36px;display:inlin
  </div>
 </section>
 
-<section class="band" id="studio" style="background:#0a2250">
+<section class="band" id="studio">
  <div class="in">
   <div class="kicker">Lo studio</div>
   <h2>Chi siamo.</h2>
   <p class="lead">Un piccolo studio italiano che fa app per il volo da diporto e sportivo. Se in una domanda o in un calcolo trovi qualcosa che non torna, scrivici e lo controlliamo.</p>
   <div class="values">
-   <div class="val"><b>Le domande</b><span>Per ogni paese è scritto da dove arrivano e a quale esame si riferiscono.</span></div>
+   <div class="val"><b>Le domande</b><span>Per ogni paese è scritto a quale esame si riferiscono e com'è fatta la prova.</span></div>
    <div class="val"><b>La pubblicità</b><span>Non c'è, e le app non tracciano chi le usa.</span></div>
    <div class="val"><b>I tuoi dati</b><span>Non serve un account. Quello che fai nell'app resta salvato sul tuo dispositivo.</span></div>
   </div>
  </div>
 </section>
 
-<section class="band" id="contatti" style="background:linear-gradient(180deg,#0a2250,var(--sky))">
+<section class="band" id="contatti">
  <div class="in">
   <div class="kicker">Contatti</div>
   <h2>Scrivici.</h2>
