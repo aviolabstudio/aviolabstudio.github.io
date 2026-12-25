@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PPL Flight Academy</title>
+<meta name="description" content="App per iPhone e iPad per studiare la teoria della licenza di pilota privato di aeroplano, PPL(A): 1.200 domande originali spiegate, lezioni, simulazione d'esame a tempo e ripasso degli errori.">
+<meta name="theme-color" content="#071a3a">
+<meta property="og:title" content="PPL Flight Academy">
+<meta property="og:description" content="Lezioni, 1.200 domande originali spiegate e simulazione a tempo per la teoria PPL(A).">
+<meta property="og:image" content="https://aviolabstudio.github.io/ppl-flight-academy/img/logo.webp">
+<link rel="canonical" href="https://aviolabstudio.github.io/ppl-flight-academy/">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Saira:ital,wght@0,600;0,700;0,800;1,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--sky:#071a3a;--sky2:#0b2a5c;--blue:#1f6fd1;--azz:#56b6f0;--gold:#d9b25c;--gold2:#f3d58c;--ink:#f3f7fc;--mut:#a9bdd6;--line:rgba(255,255,255,.12);--paper:#f6f8fb;--pink:#0c1f3f;--green:#1d9a52;--red:#d8343c}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--sky);color:var(--ink);font:16.5px/1.6 Inter,-apple-system,"Segoe UI",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Saira,"Arial Narrow",system-ui,sans-serif;line-height:1.05;margin:0}
+h1{font-size:clamp(38px,6.2vw,64px);font-style:italic;font-weight:800;letter-spacing:-.01em}
+h2{font-size:clamp(30px,4.2vw,46px);font-weight:800;font-style:italic}
+h3{font-size:21px;font-weight:700}
+p{margin:.5em 0}
+a{color:var(--azz)}
+img{max-width:100%;display:block}
+.in{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(56px,8vw,110px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.lead{font-size:clamp(17px,1.6vw,20px);color:var(--mut);max-width:62ch}
+.kicker{color:var(--gold);font-weight:700;font-size:15px;margin-bottom:12px;display:flex;align-items:center;gap:10px}
+.kicker:before{content:"";width:34px;height:4px;border-radius:2px;background:linear-gradient(90deg,var(--green) 33%,#fff 33% 66%,var(--red) 66%)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:12px 22px;border-radius:14px;font-weight:700;text-decoration:none;font-size:16px;border:1px solid transparent;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.gold{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#1d1503;box-shadow:0 8px 24px rgba(217,178,92,.35)}
+.btn.line{border-color:rgba(255,255,255,.35);color:#fff;background:rgba(255,255,255,.06)}
+.btn svg{width:22px;height:22px;flex:none}
+:focus-visible{outline:3px solid var(--gold2);outline-offset:3px}
+
+/* barra di navigazione */
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rgba(7,26,58,.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+body:before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--sky);z-index:21}
+header .in{display:flex;align-items:center;gap:18px;min-height:68px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;font-family:Saira,sans-serif;font-weight:800;font-style:italic;font-size:19px;line-height:1}
+.brand img{width:42px;height:42px;border-radius:11px}
+.brand small{display:block;font-size:12px;font-style:normal;font-weight:600;color:var(--gold);letter-spacing:.02em;margin-top:3px}
+nav.menu{display:flex;gap:4px;margin-left:auto}
+nav.menu a{white-space:nowrap;color:#dbe6f3;text-decoration:none;font-weight:600;font-size:15px;padding:10px 12px;border-radius:10px;min-height:44px;display:flex;align-items:center}
+nav.menu a:hover{background:rgba(255,255,255,.08)}
+header .btn{white-space:nowrap;min-height:44px;padding:8px 16px;font-size:14.5px}
+#mbtn{display:none;margin-left:auto;width:46px;height:46px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.06);color:#fff}
+@media(max-width:1320px){nav.menu{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:#0a2350;padding:10px max(5vw,16px) 18px;border-bottom:1px solid var(--line)}nav.menu.open{display:flex}#mbtn{display:grid;place-items:center}header .btn{display:none}}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(180deg,#0a3a86 0%,#1663bf 46%,#5aa6e6 74%,#0b2a5c 74.2%,var(--sky) 100%)}
+.hero .scene{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hero .in{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,70px);align-items:center}
+.hero .in.solo{display:block}
+.hero h1 span{display:block;color:var(--gold2)}
+.hero .lead{color:#e1ecf8}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.note{font-size:13.5px;color:var(--mut);margin-top:14px}
+.badge-logo{display:flex;align-items:center;gap:14px;margin-bottom:26px}
+.badge-logo img{width:86px;height:86px;border-radius:22px;box-shadow:0 14px 30px rgba(0,0,0,.45),0 0 0 2px rgba(255,255,255,.25)}
+.badge-logo b{font-family:Saira,sans-serif;font-style:italic;font-weight:800;font-size:22px;line-height:1.05}
+.badge-logo b small{display:block;font-style:normal;font-weight:600;font-size:14px;color:#cfe0f3;margin-top:4px}
+.phones{position:relative;height:clamp(460px,52vw,640px)}
+.phone{position:absolute;width:clamp(210px,21vw,290px);aspect-ratio:390/844;border-radius:38px;padding:9px;background:linear-gradient(145deg,#3d4756,#11161d);box-shadow:0 30px 60px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.25)}
+.phone img{width:100%;height:100%;object-fit:cover;object-position:top;border-radius:30px}
+.phone:after{content:"";position:absolute;top:16px;left:50%;transform:translateX(-50%);width:28%;height:20px;border-radius:12px;background:#05070a}
+.phones .p1{right:clamp(110px,12vw,170px);top:0;z-index:2}
+.phones .p2{right:0;top:12%;transform:rotate(5deg)}
+.wings{position:absolute;height:auto;left:3%;bottom:2%;width:44%;z-index:3;filter:drop-shadow(0 10px 14px rgba(0,0,0,.5))}
+@media(max-width:860px){.hero .in{grid-template-columns:minmax(0,1fr)}.phones{height:470px;max-width:440px;margin:0 auto;width:100%}.phones .p1{right:auto;left:0}.wings{left:auto;right:6%;width:40%}}
+
+/* numeri */
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;background:var(--line);border-radius:22px;overflow:hidden;margin-top:clamp(40px,6vw,70px);position:relative}
+.stats div{background:#0b2554;padding:24px 22px}
+.stats b{display:block;font-family:Saira,sans-serif;font-weight:800;font-style:italic;font-size:clamp(36px,4.4vw,54px);line-height:1;color:var(--gold2)}
+.stats span{color:#cfdcec;font-size:15px}
+@media(max-width:760px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* funzioni */
+.feat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,5vw,70px);align-items:center;margin-top:clamp(36px,5vw,60px)}
+.feat.rev .shot{order:2}
+.feat .shot{display:flex;justify-content:center}
+.feat .phone{position:relative;width:min(300px,78vw)}
+.feat ul{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:14px}
+.feat li{display:grid;grid-template-columns:46px minmax(0,1fr);gap:14px;align-items:start}
+.feat li i{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(180deg,#123a78,#0b2554);border:1px solid rgba(86,182,240,.35);color:var(--azz)}
+.feat li i svg{width:24px;height:24px}
+.feat li b{display:block;font-size:17px}
+.feat li span{color:var(--mut);font-size:15.5px}
+@media(max-width:860px){.feat{grid-template-columns:minmax(0,1fr)}.feat.rev .shot{order:0}}
+
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:40px}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.grid{grid-template-columns:minmax(0,1fr)}}
+.card{background:linear-gradient(180deg,#0e2d63,#0a2250);border:1px solid var(--line);border-radius:20px;padding:24px}
+.card i{width:50px;height:50px;border-radius:14px;display:grid;place-items:center;background:rgba(217,178,92,.14);color:var(--gold2);margin-bottom:16px}
+.card i svg{width:26px;height:26px}
+.card p{color:var(--mut);font-size:15.5px;margin:.4em 0 0}
+
+.gallery{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 2px 22px;margin-top:50px}
+.gallery figure{margin:0;flex:none;width:min(230px,62vw);scroll-snap-align:start}
+.gallery .phone{position:relative;width:100%}
+.gallery figcaption{text-align:center;color:var(--mut);font-size:14.5px;margin-top:12px}
+.tablets{display:flex;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 2px 22px;margin-top:40px}
+.tablets figure{margin:0;flex:none;width:min(420px,80vw);scroll-snap-align:start}
+.tablet{border-radius:28px;padding:14px;background:linear-gradient(145deg,#3d4756,#11161d);box-shadow:0 30px 60px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.25)}
+.tablet img{width:100%;height:auto;aspect-ratio:2048/2732;object-fit:cover;border-radius:16px}
+.tablets figcaption{text-align:center;color:var(--mut);font-size:14.5px;margin-top:12px}
+/* sezione chiara: esame e materie */
+.light{background:var(--paper);color:var(--pink)}
+.light .lead{color:#40536e}
+.light .kicker{color:#9a7420}
+.subj{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:22px;counter-reset:s}
+.subj div{background:#fff;border:1px solid #dfe6ef;border-radius:14px;padding:14px 16px;font-weight:600;display:flex;gap:12px;align-items:center}
+.subj div:before{counter-increment:s;content:counter(s);width:32px;height:32px;flex:none;border-radius:50%;display:grid;place-items:center;background:#0b3f8f;color:#fff;font:800 italic 16px Saira,sans-serif}
+@media(max-width:820px){.subj{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.subj{grid-template-columns:minmax(0,1fr)}}
+
+/* simulazione */
+.sim{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,5vw,70px);align-items:center}
+.gauge{max-width:420px;margin:0 auto;width:100%}
+.steps{display:grid;gap:12px;margin-top:26px}
+.steps div{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:baseline;padding:14px 18px;border-radius:14px;background:rgba(255,255,255,.05);border:1px solid var(--line)}
+.steps b{font-family:Saira,sans-serif;font-style:italic;font-weight:800;font-size:28px;color:var(--gold2);min-width:2.2ch}
+@media(max-width:860px){.sim{grid-template-columns:minmax(0,1fr)}}
+
+/* scuole e chi siamo */
+.school{background:linear-gradient(120deg,#0b2a5c,#123f86 60%,#0b2a5c);border-radius:28px;padding:clamp(28px,5vw,56px);display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:30px;align-items:center;border:1px solid rgba(217,178,92,.35);position:relative;overflow:hidden}
+.school ul{margin:16px 0 0;padding-left:20px;color:#dbe6f3}
+.school li{margin:6px 0}
+@media(max-width:860px){.school{grid-template-columns:minmax(0,1fr)}}
+.about{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(30px,5vw,70px);align-items:center}
+.patch{aspect-ratio:1;max-width:340px;width:100%;height:auto;margin:0 auto;border-radius:32px}
+@media(max-width:860px){.about{grid-template-columns:minmax(0,1fr)}}
+
+/* faq */
+.faq{margin-top:34px;display:grid;gap:12px;max-width:900px}
+details{background:#0b2554;border:1px solid var(--line);border-radius:16px;padding:4px 20px}
+summary{cursor:pointer;font-weight:700;font-size:17px;min-height:56px;display:flex;align-items:center;gap:12px;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";margin-left:auto;font:800 26px Saira,sans-serif;color:var(--gold2);transition:transform .2s}
+details[open] summary:after{transform:rotate(45deg)}
+details p{color:var(--mut);margin:0 0 16px}
+
+/* contatti */
+.contacts{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;margin-top:36px;max-width:520px}
+@media(max-width:820px){.contacts{grid-template-columns:minmax(0,1fr)}}
+.ct{background:#0b2554;border:1px solid var(--line);border-radius:18px;padding:22px;display:grid;gap:4px}
+.ct span{color:var(--mut);font-size:14px}
+.ct b{font-size:18px;overflow-wrap:anywhere}
+.ct .todo{color:#ffcf7a;font-weight:600}
+.ct a{color:#fff;text-decoration:none}
+
+footer{background:#04112a;border-top:1px solid var(--line);padding-block:44px calc(44px + env(safe-area-inset-bottom,0px));padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));color:var(--mut);font-size:14.5px}
+footer .in{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:30px}
+footer .links{display:flex;flex-wrap:wrap;gap:6px 18px;align-content:start}
+footer .links a{color:#dbe6f3;text-decoration:none;min-height:36px;display:inline-flex;align-items:center}
+.disc{border-left:3px solid var(--gold);padding-left:14px;margin-top:16px}
+@media(max-width:760px){footer .in{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="in">
+  <a class="brand" href="#top"><img src="img/logo.webp" alt="" width="42" height="42"><span>PPL Flight Academy <small>Teoria per la licenza PPL(A)</small></span></a>
+  <button id="mbtn" aria-label="Apri il menu" aria-expanded="false" aria-controls="menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <nav class="menu" id="menu" aria-label="Sezioni">
+   <a href="#app">L'app</a><a href="#esami">Esame</a><a href="#simulazione">Simulazione</a><a href="#scuole">Scuole di volo</a><a href="#chi-siamo">Chi siamo</a><a href="#faq">Domande</a><a href="#contatti">Contatti</a><a href="../index.html">AvioLab Studio</a>
+  </nav>
+  <a class="btn gold" href="#scarica">In arrivo</a>
+ </div>
+</header>
+
+<section class="hero band" id="top">
+ <svg class="scene" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+  <defs>
+   <linearGradient id="m1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fb4e3"/><stop offset="1" stop-color="#3f7fc4"/></linearGradient>
+   <linearGradient id="m2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c63a8"/><stop offset="1" stop-color="#143f7c"/></linearGradient>
+   <linearGradient id="cl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#d6e7f7"/></linearGradient>
+  </defs>
+  <g fill="none" stroke="rgba(255,255,255,.22)" stroke-width="2">
+   <circle cx="1060" cy="330" r="300"/>
+   <circle cx="1060" cy="330" r="270" stroke-dasharray="2 14"/>
+  </g>
+  <text x="1060" y="18" fill="rgba(255,255,255,.55)" font-family="Saira,sans-serif" font-weight="800" font-size="34" text-anchor="middle">N</text>
+  <path d="M1060 30l10 26h-20z" fill="rgba(255,255,255,.55)"/>
+  <g fill="url(#cl)" opacity=".9">
+   <path transform="translate(-200 0)" d="M-20 600c40-30 90-34 120-14 20-40 80-50 112-20 30-26 86-20 100 18 40-6 70 10 74 36H-20z"/>
+   <path d="M980 630c30-22 70-24 94-8 18-30 66-36 92-12 26-18 66-12 78 16 34-4 58 10 60 30H980z" opacity=".85"/>
+  </g>
+  <path d="M0 662 L140 600 L250 640 L380 570 L520 640 L640 596 L780 650 L900 590 L1040 646 L1180 600 L1320 650 L1440 610 V700 H0Z" fill="url(#m1)"/>
+  <path d="M0 690 L180 650 L330 690 L470 640 L640 692 L820 652 L980 694 L1150 655 L1310 690 L1440 664 V720 H0Z" fill="url(#m2)"/>
+  <path d="M-40 780 C300 700 620 600 980 470 C1150 410 1300 330 1480 230" fill="none" stroke="#1d9a52" stroke-width="16" stroke-linecap="round" opacity=".9"/>
+  <path d="M-40 800 C300 720 620 620 980 490 C1150 430 1300 350 1480 250" fill="none" stroke="#fff" stroke-width="16" stroke-linecap="round" opacity=".92"/>
+  <path d="M-40 820 C300 740 620 640 980 510 C1150 450 1300 370 1480 270" fill="none" stroke="#d8343c" stroke-width="16" stroke-linecap="round" opacity=".9"/>
+ </svg>
+ <div class="in">
+  <div>
+   <div class="badge-logo"><img src="img/logo.webp" alt="Logo PPL Flight Academy" width="86" height="86"><b>PPL Flight Academy <small>App per iPhone e iPad</small></b></div>
+   <h1>La teoria PPL <span>su iPhone e iPad.</span></h1>
+   <p class="lead">Per chi studia da pilota privato di aeroplano, PPL(A). Trovi le lezioni delle nove materie e 1.200 domande originali, ognuna con la spiegazione e la fonte. Quando te la senti provi la simulazione a tempo.</p>
+   <div class="cta">
+    <a class="btn gold" href="#scarica"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.6c0-2.5 2-3.6 2.1-3.7-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.8.9s-2-.9-3.3-.9C6.1 7 4.5 8 3.6 9.6c-1.9 3.3-.5 8.1 1.3 10.8.9 1.3 2 2.8 3.4 2.7 1.4-.1 1.9-.9 3.5-.9s2.1.9 3.5.9 2.4-1.4 3.2-2.7c1-1.5 1.4-3 1.4-3.1-.1 0-2.7-1-2.7-4.1zM14 5.1c.7-.9 1.2-2.1 1.1-3.3-1 0-2.3.7-3 1.6-.7.8-1.3 2-1.1 3.2 1.2.1 2.3-.6 3-1.5z"/></svg>In arrivo su App Store</a>
+    <a class="btn line" href="#app">Guarda com'è fatta</a>
+   </div>
+   <p class="note">Non è un'app ufficiale: non è affiliata né approvata da alcun ente, e le domande non sono quelle dell'esame.</p>
+  </div>
+  <div class="phones">
+   <div class="phone p1"><img src="img/app-home.webp" alt="La home dell'app con l'indicatore Flight Readiness" loading="eager"></div>
+   <div class="phone p2"><img src="img/app-statistiche.webp" alt="Le statistiche di studio"></div>
+   <img class="wings" src="../vds-flight-academy/img/ali-dorate.webp" alt="" width="860" height="235">
+  </div>
+ </div>
+ <div class="in solo">
+  <div class="stats">
+   <div><b>1.200</b><span>domande originali, tutte spiegate</span></div>
+   <div><b>9</b><span>materie, ognuna con lezione e quiz</span></div>
+   <div><b>120</b><span>domande nella simulazione completa</span></div>
+   <div><b>75%</b><span>di risposte giuste, in ogni materia</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="app">
+ <div class="in">
+  <div class="kicker">L'app</div>
+  <h2>Come si studia.</h2>
+  <p class="lead">Leggi la lezione, fai le domande di quella materia e guardi dove sbagli. Le statistiche ti dicono quali materie sono rimaste indietro.</p>
+  <div class="feat">
+   <div class="shot"><div class="phone"><img src="img/app-risposta.webp" alt="Una domanda di meteorologia con la risposta corretta, la spiegazione e la fonte" loading="lazy"></div></div>
+   <div>
+    <h3>Lezioni, quiz e simulazione</h3>
+    <ul id="flist"></ul>
+   </div>
+  </div>
+  <div class="grid" id="tools"></div>
+ </div>
+</section>
+
+<section class="band" id="ipad" style="padding-top:0">
+ <div class="in">
+  <div class="kicker">iPad</div>
+  <h2>Su iPad c'è più spazio.</h2>
+  <p class="lead">Le funzioni sono quelle dell'iPhone, cambia la disposizione. Nella home l'indicatore e le spie delle materie stanno uno accanto all'altro.</p>
+  <div class="tablets" aria-label="Schermate dell'app su iPad">
+   <figure><div class="tablet"><img src="img/ipad-home.webp" alt="La home su iPad con le spie delle materie" loading="lazy" width="1024" height="1365"></div><figcaption>La home con le spie delle materie</figcaption></figure>
+   <figure><div class="tablet"><img src="img/ipad-materie.webp" alt="Le nove materie su iPad, con i progressi di ognuna" loading="lazy" width="1024" height="1365"></div><figcaption>Le nove materie con i progressi</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section class="band light" id="esami">
+ <div class="in">
+  <div class="kicker">Esame</div>
+  <h2>È fatta per la licenza PPL(A).</h2>
+  <p class="lead">L'app segue le nove materie della teoria per la licenza di pilota privato di aeroplano. Le domande le abbiamo scritte noi, partendo da norme e manuali pubblici: sotto ogni risposta trovi la fonte da approfondire.</p>
+  <h3 style="margin-top:40px;color:var(--pink)">Le nove materie della licenza PPL(A)</h3>
+  <div class="subj" id="subj"></div>
+ </div>
+</section>
+
+<section class="band" id="simulazione">
+ <div class="in sim">
+  <div>
+   <div class="kicker">Simulazione d'esame</div>
+   <h2>120 domande, 75% in ogni materia.</h2>
+   <p class="lead">Puoi farla completa o una materia alla volta, con il tempo che scorre sullo schermo. Se la tua scuola ti indica altri numeri, puoi cambiare le domande e i minuti di ogni materia.</p>
+   <div class="steps">
+    <div><b>1</b><span>Leggi la lezione e fai le domande di quella materia.</span></div>
+    <div><b>2</b><span>Continua con l'allenamento: prima arrivano le domande mai viste, poi quelle sbagliate.</span></div>
+    <div><b>3</b><span>Rifai gli errori quando l'app te li ripropone.</span></div>
+    <div><b>4</b><span>Con Flight Readiness almeno a 85 e le ultime tre simulazioni complete superate, guadagni il distintivo «Pronto per l'esame».</span></div>
+   </div>
+  </div>
+  <svg class="gauge" viewBox="0 0 400 400" role="img" aria-label="Strumento Flight Readiness all'85 per cento">
+   <defs><radialGradient id="gf" cx=".5" cy=".4" r=".6"><stop offset="0" stop-color="#1b2633"/><stop offset="1" stop-color="#05080c"/></radialGradient>
+   <linearGradient id="gb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4a5564"/><stop offset="1" stop-color="#151a21"/></linearGradient></defs>
+   <rect x="10" y="10" width="380" height="380" rx="46" fill="url(#gb)"/>
+   <circle cx="200" cy="200" r="160" fill="#0b0f14" stroke="#8b95a3" stroke-width="6"/>
+   <circle cx="200" cy="200" r="150" fill="url(#gf)"/>
+   <g fill="none" stroke-width="10">
+    <path d="M97.5 302.5A145 145 0 0 1 134.2 70.8" stroke="#ef5350"/>
+    <path d="M134.2 70.8A145 145 0 0 1 334.0 144.5" stroke="#ffb547"/>
+    <path d="M334.0 144.5A145 145 0 0 1 302.5 302.5" stroke="#3ddc97"/>
+   </g>
+   <g id="ticks" stroke="#e8eef5" stroke-linecap="round"></g>
+   <text x="200" y="150" fill="#56b6f0" font-family="Saira,sans-serif" font-weight="700" font-size="20" text-anchor="middle" letter-spacing="2">FLIGHT READINESS</text>
+   <rect x="150" y="262" width="100" height="52" rx="8" fill="#03060a" stroke="#2a3340"/>
+   <text x="200" y="301" fill="#3ddc97" font-family="Saira,sans-serif" font-weight="800" font-size="38" text-anchor="middle">85</text>
+   <g transform="rotate(94.5 200 200)"><path d="M200 200 L200 68" stroke="#f3f7fc" stroke-width="6" stroke-linecap="round"/></g>
+   <circle cx="200" cy="200" r="16" fill="#9aa4b1" stroke="#1b222b" stroke-width="3"/>
+  </svg>
+ </div>
+</section>
+
+<section class="band" id="scuole" style="padding-top:0">
+ <div class="in school">
+  <div>
+   <div class="kicker">Scuole di volo</div>
+   <h2>Se insegni in una scuola di volo.</h2>
+   <p class="lead" style="color:#dbe6f3">L'app può affiancare il corso di teoria. Gli allievi si esercitano a casa, e guardando le loro statistiche si vede quali materie conviene riprendere.</p>
+   <ul><li>Domande divise per materia</li><li>Simulazione d'esame a tempo</li><li>Triangolo del vento, METAR e formule, comodi anche in aula</li></ul>
+  </div>
+  <div><a class="btn gold" href="mailto:aviolabstudio@gmail.com?subject=PPL%20Flight%20Academy%20per%20la%20mia%20scuola">Scrivici</a></div>
+ </div>
+</section>
+
+<section class="band" id="chi-siamo" style="background:#0a2250">
+ <div class="in about">
+  <img class="patch" src="../img/logo.webp" alt="Logo di AvioLab Studio" width="720" height="720" loading="lazy">
+  <div>
+   <div class="kicker">Chi siamo</div>
+   <h2>L'app per chi studia da pilota privato.</h2>
+   <p class="lead"><a href="../index.html">AvioLab Studio</a> è un piccolo studio indipendente italiano che fa app per il volo da diporto e sportivo.</p>
+   <p class="lead">Se una domanda ti sembra poco chiara, o una risposta non ti torna, scrivici e la controlliamo.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="faq">
+ <div class="in">
+  <div class="kicker">Dubbi</div>
+  <h2>Domande frequenti.</h2>
+  <div class="faq" id="faqs"></div>
+ </div>
+</section>
+
+<section class="band" id="contatti" style="background:linear-gradient(180deg,var(--sky),#0a2250)">
+ <div class="in" id="scarica">
+  <div class="kicker">Contatti</div>
+  <h2>Scrivici.</h2>
+  <p class="lead">Per segnalare un errore, per la tua scuola di volo o per sapere quando esce l'app.</p>
+  <div class="contacts">
+   <div class="ct"><span>Email</span><b><a href="mailto:aviolabstudio@gmail.com">aviolabstudio@gmail.com</a></b></div>
+  </div>
+  <div class="cta" style="margin-top:34px">
+   <a class="btn gold" href="#top">In arrivo su App Store</a>
+  </div>
+ </div>
+</section>
+
+<footer>
+ <div class="in">
+  <div>
+   <a class="brand" href="#top"><img src="img/logo.webp" alt="" width="42" height="42"><span>PPL Flight Academy <small>© 2026 AvioLab Studio</small></span></a>
+   <p class="disc">PPL Flight Academy è uno strumento di studio personale e non sostituisce il corso presso una scuola di volo, l'istruttore né i testi normativi. Non è un'app ufficiale e non è affiliata né approvata da alcun ente. Non serve per la navigazione né per la condotta del volo.</p>
+  </div>
+  <div class="links">
+   <a href="#app">L'app</a><a href="#esami">Esame</a><a href="#faq">Domande frequenti</a><a href="#contatti">Contatti</a><a href="../index.html">Tutte le app di AvioLab Studio</a><a href="privacy.html">Privacy</a><a href="privacy.html#assistenza">Assistenza</a><a href="privacy.html#termini">Termini d'uso</a>
+  </div>
+ </div>
+</footer>
+
+<script>
+{
+const I={
+ book:'<path d="M4 5.5C7 4 10 4 12 6c2-2 5-2 8-.5V19c-3-1.5-6-1.5-8 .5-2-2-5-2-8-.5z"/><path d="M12 6v13.5"/>',
+ plane:'<path d="M12 3c.8 0 1.2 1.4 1.2 3v3.6l7.3 3.3v2l-7.3-1.6v4.5l2.6 1.8v1.6L12 20.4l-3.8.8v-1.6l2.6-1.8v-4.5l-7.3 1.6v-2l7.3-3.3V6c0-1.6.4-3 1.2-3z"/>',
+ clip:'<rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M8.5 12.5l2.2 2.2 4.8-4.8"/>',
+ redo:'<path d="M20 12a8 8 0 1 1-2.3-5.6M20 4v5h-5"/>',
+ gauge:'<path d="M4 17a8 8 0 1 1 16 0"/><path d="M12 17l4-5"/>',
+ chat:'<path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/>',
+ wind:'<path d="M3 9h11a3 3 0 1 0-3-3M3 15h15a3 3 0 1 1-3 3M3 12h8"/>',
+ medal:'<circle cx="12" cy="15" r="5"/><path d="M8.5 11 6 3h4l2 5 2-5h4l-2.5 8"/>',
+ chart:'<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',
+ globe:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>'
+};
+const svg=k=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">${I[k]}</svg>`;
+
+const F=[
+ ['book','Lezioni per materia','I punti chiave della teoria. Da lì passi alle domande della stessa materia.'],
+ ['plane','Allenamento e quiz rapido','20 domande alla volta, a cominciare da quelle mai viste. Se hai poco tempo, il quiz rapido ne ha 10 da tutte le materie.'],
+ ['clip','Simulazione d\'esame a tempo','120 domande con il tempo che scorre, oppure una sola materia. Ogni prova resta nel diario, così puoi confrontarle.'],
+ ['redo','Recupero degli errori','Le domande sbagliate ricompaiono a intervalli, finché non le sai.']
+];
+document.getElementById('flist').innerHTML=F.map(f=>`<li><i>${svg(f[0])}</i><div><b>${f[1]}</b><span>${f[2]}</span></div></li>`).join('');
+
+const T=[
+ ['gauge','Flight Readiness','Un indicatore da 0 a 100 che si muove man mano che studi. Si parte da «allievo a terra» e si arriva a «pronto al check».'],
+ ['chart','Statistiche e pannello spie','Una spia per materia: verde se è pronta, ambra se va consolidata, rossa se è da ripassare.'],
+ ['wind','Biblioteca e strumenti','Mappe concettuali, triangolo del vento, calcoli di navigazione, METAR, formule, strumenti di bordo e un glossario.'],
+ ['medal','Distintivi dorati','Se ne guadagna uno a ogni traguardo. Il primo è «Allievo pilota», l\'ultimo «Pronto per l\'esame».'],
+ ['book','Spiegazione e fonte','Dopo ogni risposta leggi perché è giusta e quale norma o manuale approfondire.'],
+ ['globe','Senza internet','Domande e lezioni sono dentro l\'app. I progressi restano sul tuo dispositivo.']
+];
+document.getElementById('tools').innerHTML=T.map(t=>`<div class="card"><i>${svg(t[0])}</i><h3>${t[1]}</h3><p>${t[2]}</p></div>`).join('');
+
+document.getElementById('subj').innerHTML=['Diritto aeronautico','Prestazioni umane','Meteorologia','Comunicazioni','Navigazione','Principi del volo','Procedure operative','Prestazioni e pianificazione','Conoscenza degli aeromobili'].map(s=>`<div>${s}</div>`).join('');
+
+const Q=[
+ ['L\'app è ufficiale?','No. Non è affiliata né approvata da alcun ente. Per l\'esame segui le indicazioni della tua scuola e le norme in vigore.'],
+ ['Le domande sono quelle dell\'esame vero?','No, sono domande originali, scritte per studiare. Gli argomenti sono quelli delle nove materie del programma, ma all\'esame le domande possono essere diverse.'],
+ ['Quando esce?','È in arrivo su App Store. Se vuoi un avviso quando si può scaricare, scrivici.'],
+ ['Quanto costa?','Puoi provare tutta l\'app gratis per 1 giorno. Poi la sblocchi per sempre con un unico acquisto: nessun abbonamento e nessun addebito automatico.'],
+ ['Come funziona la simulazione?','Quella completa ha 120 domande a tempo sulle nove materie, e per superarla serve almeno il 75% di risposte giuste in ogni materia. Puoi anche fare una materia sola. Ogni prova resta nel diario.'],
+ ['L\'app raccoglie i miei dati?','No, non raccoglie dati personali. Non serve un account, non ci sono pubblicità né tracciamento, e i progressi restano salvati solo sul tuo dispositivo.'],
+ ['Funziona senza connessione?','Sì, per studiare non serve la connessione. Serve solo per attivare la prova gratuita e per l\'acquisto.'],
+ ['Va bene anche per il VDS?','No, è fatta per la licenza PPL(A). Per l\'attestato VDS c\'è <a href="../vds-flight-academy/index.html">VDS Flight Academy</a>.'],
+ ['Sostituisce la scuola di volo?','No. Serve per studiare e ripassare. Per l\'esame e per il volo il riferimento restano il corso, l\'istruttore e i testi normativi in vigore.']
+];
+document.getElementById('faqs').innerHTML=Q.map(q=>`<details><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join('');
+
+let t='';for(let i=0;i<=50;i++){const a=(-135+i*5.4)*Math.PI/180,big=i%5===0,r1=big?118:126,r2=138;t+=`<line x1="${200+r1*Math.sin(a)}" y1="${200-r1*Math.cos(a)}" x2="${200+r2*Math.sin(a)}" y2="${200-r2*Math.cos(a)}" stroke-width="${big?4:2}"/>`}
+document.getElementById('ticks').innerHTML=t;
+
+const mb=document.getElementById('mbtn'),mn=document.getElementById('menu');
+mb.addEventListener('click',()=>{const o=mn.classList.toggle('open');mb.setAttribute('aria-expanded',o)});
+mn.addEventListener('click',e=>{if(e.target.tagName==='A'){mn.classList.remove('open');mb.setAttribute('aria-expanded','false')}});
+}
+</script>
+</body>
+</html>
