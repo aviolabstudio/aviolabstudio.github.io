@@ -7,6 +7,9 @@
 <meta name="description" content="RadioFlight è un simulatore di fonia aeronautica per iPhone: 13 scenari in italiano e in inglese per allievi e piloti VDS e PPL.">
 <meta name="theme-color" content="#071a3a">
 <link rel="canonical" href="https://aviolabstudio.github.io/radioflight/">
+<link rel="alternate" hreflang="it" href="https://aviolabstudio.github.io/radioflight/">
+<link rel="alternate" hreflang="en" href="https://aviolabstudio.github.io/en/radioflight/">
+<link rel="alternate" hreflang="x-default" href="https://aviolabstudio.github.io/en/radioflight/">
 <meta property="og:title" content="RadioFlight">
 <meta property="og:description" content="Simulatore di fonia aeronautica per iPhone.">
 <meta property="og:type" content="website">
@@ -101,6 +104,10 @@ footer .links a{color:#dbe6f3;text-decoration:none;min-height:36px;display:inlin
 .info h2{font-size:clamp(26px,3vw,36px)}
 .info p{color:var(--mut);max-width:60ch}
 @media(max-width:820px){.info{grid-template-columns:minmax(0,1fr)}}
+.hero .note{color:#eef5fc;text-shadow:0 1px 3px rgba(7,26,58,.75)}
+@media(max-width:480px){header nav.menu:not([id]){display:none}nav.menu:not([id])+.lang{margin-left:auto}}
+.lang{flex:none;color:#dbe6f3;text-decoration:none;font-weight:700;font-size:14px;min-width:44px;min-height:44px;border:1px solid var(--line);border-radius:12px;display:grid;place-items:center;padding:0 10px}
+.lang:hover{background:rgba(255,255,255,.08)}
 </style>
 </head>
 <body>
@@ -111,6 +118,7 @@ footer .links a{color:#dbe6f3;text-decoration:none;min-height:36px;display:inlin
   <nav class="menu" aria-label="Sezioni">
    <a href="#app">L'app</a><a href="#scenari">Scenari</a><a href="#prezzi">Prezzi</a><a href="#contatti">Contatti</a><a href="../index.html">AvioLab Studio</a>
   </nav>
+  <a class="lang" href="../en/radioflight/index.html" hreflang="en" lang="en" aria-label="English version">EN</a>
  </div>
 </header>
 
@@ -119,10 +127,10 @@ footer .links a{color:#dbe6f3;text-decoration:none;min-height:36px;display:inlin
   <div>
    <span class="pill">In Italia in arrivo</span>
    <h1>La radio di bordo <span>si impara parlando.</span></h1>
-   <p class="lead">RadioFlight è un simulatore di chiamate radio per iPhone, pensato per allievi e piloti VDS e PPL. Tu sei il pilota e parli al microfono. L'app fa la torre, l'AFIS o gli altri aerei, in italiano o in inglese.</p>
+   <p class="lead">RadioFlight è un simulatore di comunicazioni radio per iPhone, rivolto ad allievi e piloti VDS e PPL. Nel ruolo del pilota si trasmette al microfono; l'app risponde come torre, AFIS o altro traffico, in italiano o in inglese.</p>
    <div class="cta">
-    <a class="btn gold" href="mailto:aviolabstudio@gmail.com?subject=RadioFlight%3A%20avvisatemi%20quando%20arriva%20in%20Italia">Avvisami quando arriva</a>
-    <a class="btn line" href="#app">Guarda com'è fatta</a>
+    <a class="btn gold" href="mailto:aviolabstudio@gmail.com?subject=RadioFlight%3A%20avviso%20di%20uscita%20in%20Italia">Avvisami al lancio</a>
+    <a class="btn line" href="#app">Scopri l'app</a>
    </div>
    <p class="note">Non è un'app ufficiale: non è affiliata né approvata da alcun ente.</p>
   </div>
@@ -134,19 +142,19 @@ footer .links a{color:#dbe6f3;text-decoration:none;min-height:36px;display:inlin
  <div class="in">
   <div class="kicker">L'app</div>
   <h2>Come funziona.</h2>
-  <p class="lead">Non è un quiz a risposte multiple: le chiamate le fai a voce, una dopo l'altra, come in volo.</p>
+  <p class="lead">Non un quiz a risposta multipla: le chiamate si effettuano a voce, una dopo l'altra, come in volo.</p>
   <div class="steps">
    <figure>
     <div class="phone"><img src="img/app-scenari.webp" alt="L'elenco degli scenari, con la scelta tra italiano e inglese" width="620" height="1348" loading="lazy"></div>
-    <figcaption><h3>Scegli lo scenario</h3><p>Senza torre, con AFIS o con la torre. Ogni scenario si può fare nelle due lingue.</p></figcaption>
+    <figcaption><h3>Scegli lo scenario</h3><p>Senza torre, con AFIS o con torre di controllo. Ogni scenario è disponibile in entrambe le lingue.</p></figcaption>
    </figure>
    <figure>
     <div class="phone"><img src="img/app-simulatore.webp" alt="Il simulatore con la frequenza, la posizione nel circuito e il pulsante per trasmettere" width="620" height="1348" loading="lazy"></div>
-    <figcaption><h3>Premi e parla</h3><p>L'app ti dice dove sei. Tieni premuto il pulsante, fai la chiamata e ascolti la risposta.</p></figcaption>
+    <figcaption><h3>Premi e trasmetti</h3><p>L'app indica la posizione del velivolo. Tieni premuto il pulsante, effettui la chiamata e ascolti la risposta.</p></figcaption>
    </figure>
    <figure>
     <div class="phone"><img src="img/app-correzione.webp" alt="La correzione finale, con le chiamate corrette e il pulsante per ripetere il passo da migliorare" width="620" height="1348" loading="lazy"></div>
-    <figcaption><h3>Rivedi gli errori</h3><p>Alla fine vedi che cosa mancava o era sbagliato, compresi i readback, e ripeti solo i passaggi da migliorare.</p></figcaption>
+    <figcaption><h3>Analizza gli errori</h3><p>Al termine l'app evidenzia omissioni ed errori, readback compresi, e consente di ripetere soltanto i passaggi da perfezionare.</p></figcaption>
    </figure>
   </div>
  </div>
@@ -156,7 +164,7 @@ footer .links a{color:#dbe6f3;text-decoration:none;min-height:36px;display:inlin
  <div class="in">
   <div class="kicker">Scenari</div>
   <h2>13 scenari, due lingue.</h2>
-  <p class="lead">Gli scenari e i menu sono in italiano o in inglese. Seguono le regole ENAC in vigore in Italia: in altri Paesi la fraseologia può essere diversa. Aeroporti, aviosuperfici e nominativi sono di fantasia.</p>
+  <p class="lead">Scenari e menu sono disponibili in italiano e in inglese. Seguono le regole ENAC in vigore in Italia: in altri Paesi la fraseologia può differire. Aeroporti, aviosuperfici e nominativi sono di fantasia.</p>
   <div class="groups">
    <div class="group"><h3>Circuito e aeroporto</h3><ul>
     <li>Circuito in aviosuperficie</li><li>Aeroporto con AFIS</li><li>Partenza da un aeroporto controllato</li><li>Avvicinamento a un aeroporto controllato</li><li>Avvicinamento con riattaccata</li></ul></div>
@@ -180,26 +188,26 @@ footer .links a{color:#dbe6f3;text-decoration:none;min-height:36px;display:inlin
 <section class="band" id="prezzi">
  <div class="in">
   <div class="kicker">Prezzi</div>
-  <h2>Prima provi, poi decidi.</h2>
-  <p class="lead">L'app si scaricherà gratis e la prova non costa nulla.</p>
+  <h2>Prima la prova, poi l'abbonamento.</h2>
+  <p class="lead">Il download dell'app sarà gratuito, così come la prova.</p>
   <div class="groups">
    <div class="group"><h3>Prova gratuita</h3><p class="price">0 €</p><p>Una sola chiamata radio, in uno scenario a tua scelta.</p></div>
    <div class="group"><h3>Premium mensile</h3><p class="price">4,99 € <small>al mese</small></p><p>Tutti gli scenari, in italiano e in inglese.</p></div>
    <div class="group"><h3>Premium annuale</h3><p class="price">29,99 € <small>all'anno</small></p><p>Gli stessi contenuti del mensile.</p></div>
   </div>
-  <p class="note">Ogni 6 mesi aggiungiamo nuovi scenari, compresi nell'abbonamento. Prezzi per l'Italia: negli altri Paesi vale quello mostrato da App Store. L'abbonamento si rinnova da solo e si disdice dalle impostazioni dell'account Apple, almeno 24 ore prima della scadenza.</p>
+  <p class="note">Ogni 6 mesi vengono aggiunti nuovi scenari, compresi nell'abbonamento. I prezzi si riferiscono all'Italia: negli altri Paesi vale quello indicato dall'App Store. L'abbonamento si rinnova automaticamente e si disdice dalle impostazioni dell'account Apple, almeno 24 ore prima della scadenza.</p>
  </div>
 </section>
 
 <section class="band" style="padding-top:0">
  <div class="in info">
   <div>
-   <h2>Serve per esercitarsi.</h2>
-   <p>RadioFlight non sostituisce il corso, l'istruttore né le norme in vigore, e non rilascia attestazioni di lingua. Le chiamate d'esempio sono composte per l'app e non sono frasi ufficiali. Non va usata in volo.</p>
+   <h2>Uno strumento per esercitarsi.</h2>
+   <p>RadioFlight non sostituisce il corso, l'istruttore né le norme in vigore e non rilascia attestazioni di competenza linguistica. Le chiamate d'esempio sono state composte per l'app e non costituiscono frasi ufficiali. Non va utilizzata in volo.</p>
   </div>
   <div>
-   <h2>La tua voce.</h2>
-   <p>L'app usa il microfono solo mentre tieni premuto il pulsante. Se l'iPhone può trascrivere da solo, l'audio resta sul dispositivo. Altrimenti lo elaborano i server Apple. Noi non conserviamo nessuna registrazione vocale: l'audio non ci arriva. Non serve un account.</p>
+   <h2>Il trattamento della voce.</h2>
+   <p>Il microfono è attivo soltanto mentre tieni premuto il pulsante. Se l'iPhone è in grado di trascrivere autonomamente, l'audio resta sul dispositivo; in caso contrario viene elaborato dai server di Apple. Noi non riceviamo l'audio e non conserviamo alcuna registrazione vocale. Non è richiesto alcun account.</p>
   </div>
  </div>
 </section>
@@ -207,8 +215,8 @@ footer .links a{color:#dbe6f3;text-decoration:none;min-height:36px;display:inlin
 <section class="band alt" id="contatti">
  <div class="in">
   <div class="kicker">Contatti</div>
-  <h2>Scrivici.</h2>
-  <p class="lead">Per una domanda sull'app, per segnalare un errore o per proporre uno scenario.</p>
+  <h2>Contattaci.</h2>
+  <p class="lead">Per informazioni sull'app, per segnalare un'inesattezza o proporre uno scenario.</p>
   <div class="contacts">
    <div class="ct"><span>Email</span><b><a href="mailto:aviolabstudio@gmail.com?subject=RadioFlight">aviolabstudio@gmail.com</a></b></div>
   </div>

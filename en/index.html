@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AvioLab Studio</title>
+<meta name="description" content="AvioLab Studio develops apps for civil aviation: VDS Flight Academy for the Italian VDS certificate theory exam, PPL Flight Academy for the private pilot licence, RadioFlight for radiotelephony and AvioKit, coming soon, for flight preparation.">
+<meta name="theme-color" content="#071a3a">
+<link rel="canonical" href="https://aviolabstudio.github.io/en/">
+<link rel="alternate" hreflang="it" href="https://aviolabstudio.github.io/">
+<link rel="alternate" hreflang="en" href="https://aviolabstudio.github.io/en/">
+<link rel="alternate" hreflang="x-default" href="https://aviolabstudio.github.io/en/">
+<meta property="og:title" content="AvioLab Studio">
+<meta property="og:description" content="Apps for pilots and future pilots.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://aviolabstudio.github.io/en/">
+<meta property="og:image" content="https://aviolabstudio.github.io/img/anteprima.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="../img/favicon.png">
+<link rel="apple-touch-icon" href="../img/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Saira:ital,wght@0,600;0,700;0,800;1,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--sky:#071a3a;--sky2:#0b2a5c;--azz:#56b6f0;--gold:#d9b25c;--gold2:#f3d58c;--ink:#f3f7fc;--mut:#d3dfef;--line:rgba(255,255,255,.12);--green:#1d9a52;--red:#d8343c}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+html{background:var(--sky)}
+body{margin:0;color:var(--ink);font:16.5px/1.6 Inter,-apple-system,"Segoe UI",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Saira,"Arial Narrow",system-ui,sans-serif;line-height:1.05;margin:0}
+h1{font-size:clamp(40px,6.6vw,72px);font-style:italic;font-weight:800;letter-spacing:-.01em}
+h2{font-size:clamp(30px,4.2vw,46px);font-weight:800;font-style:italic}
+h3{font-size:24px;font-weight:800;font-style:italic}
+p{margin:.5em 0}
+a{color:var(--azz)}
+img{max-width:100%;display:block}
+.in{max-width:1180px;margin:0 auto}
+.band{padding-block:clamp(56px,8vw,110px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.lead{font-size:clamp(17px,1.6vw,20px);color:var(--mut);max-width:60ch}
+.kicker{color:var(--gold2);font-weight:700;font-size:15px;margin-bottom:12px;display:flex;align-items:center;gap:10px}
+.kicker:before{content:"";width:34px;height:4px;border-radius:2px;background:linear-gradient(90deg,var(--green) 33%,#fff 33% 66%,var(--red) 66%)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:12px 22px;border-radius:14px;font-weight:700;text-decoration:none;font-size:16px;border:1px solid transparent;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.gold{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#1d1503;box-shadow:0 8px 24px rgba(217,178,92,.35)}
+.btn.line{border-color:rgba(255,255,255,.35);color:#fff;background:rgba(255,255,255,.06)}
+:focus-visible{outline:3px solid var(--gold2);outline-offset:3px}
+
+.sfondo{position:fixed;inset:0 0 auto;height:100vh;height:100lvh;z-index:-1;pointer-events:none;background:radial-gradient(circle at 50% 42%,#124a9c 0%,#0b2a5c 48%,#071a3a 100%)}
+.sfondo:before{content:"";position:absolute;inset:0;background:url(../img/sfondo-logo.webp) 50% 50%/min(118vh,128vw) auto no-repeat;opacity:.16}
+
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rgba(7,26,58,.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+body:before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--sky);z-index:21}
+header .in{display:flex;align-items:center;gap:18px;min-height:68px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;font-family:Saira,sans-serif;font-weight:800;font-style:italic;font-size:20px;line-height:1}
+.brand img{width:46px;height:46px;flex:none}
+.brand small{display:block;font-size:12px;font-style:normal;font-weight:600;color:var(--gold);letter-spacing:.02em;margin-top:3px}
+nav.menu{display:flex;gap:4px;margin-left:auto}
+nav.menu a{color:#dbe6f3;text-decoration:none;font-weight:600;font-size:15px;padding:10px 12px;border-radius:10px;min-height:44px;display:flex;align-items:center}
+nav.menu a:hover{background:rgba(255,255,255,.08)}
+
+.hero{position:relative;padding-bottom:clamp(64px,9vw,120px)}
+.hero .in{position:relative;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(28px,5vw,70px);align-items:center}
+.hero h1 span{display:block;color:var(--gold2)}
+.hero .lead{color:#e1ecf8}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.patch{width:100%;max-width:360px;height:auto;margin:0 auto;border-radius:32px;box-shadow:0 24px 50px rgba(0,0,0,.4)}
+@media(max-width:860px){.hero .in{grid-template-columns:minmax(0,1fr)}.patch{max-width:260px}}
+
+.apps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:44px}
+@media(max-width:1080px){.apps{grid-template-columns:minmax(0,1fr)}}
+.app{background:linear-gradient(180deg,#0e2d63,#0a2250);border:1px solid var(--line);border-radius:24px;padding:28px;display:grid;gap:16px;align-content:start}
+.app.main{border-color:rgba(217,178,92,.45)}
+.app .top{display:flex;align-items:center;gap:16px}
+.app .ico{width:76px;height:76px;border-radius:19px;flex:none;box-shadow:0 10px 24px rgba(0,0,0,.4),0 0 0 2px rgba(255,255,255,.18);overflow:hidden;background:#123a78;display:grid;place-items:center}
+.app .ico img{width:100%;height:100%;object-fit:cover}
+.app .ico svg{width:40px;height:40px;color:var(--mut)}
+.app small{display:block;color:var(--gold);font-weight:600;font-size:14px;margin-top:4px}
+.app p{color:var(--mut);margin:0}
+.app ul{margin:0;padding-left:20px;color:#dbe6f3}
+.app li{margin:4px 0}
+.pill{display:inline-block;padding:4px 12px;border-radius:999px;font-size:13px;font-weight:700;background:#fdf0d4;color:#8a5a00;justify-self:start}
+.pill.dev{background:rgba(255,255,255,.1);color:#cfe0f3}
+.app.soon{grid-column:1/-1;border-style:dashed;background:rgba(8,30,70,.82)}
+
+.values{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:40px}
+@media(max-width:820px){.values{grid-template-columns:minmax(0,1fr)}}
+.val{background:rgba(8,30,70,.82);border:1px solid var(--line);border-radius:20px;padding:24px}
+.val b{display:block;font:800 italic 22px Saira,sans-serif;color:var(--gold2);margin-bottom:6px}
+.val span{color:var(--mut);font-size:15.5px}
+
+.contacts{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;margin-top:36px;max-width:520px}
+@media(max-width:700px){.contacts{grid-template-columns:minmax(0,1fr)}}
+.ct{background:#0b2554;border:1px solid var(--line);border-radius:18px;padding:22px;display:grid;gap:4px}
+.ct span{color:var(--mut);font-size:14px}
+.ct b{font-size:18px;overflow-wrap:anywhere}
+.ct .todo{color:#ffcf7a;font-weight:600}
+.ct a{color:#fff;text-decoration:none}
+
+footer{background:#04112a;border-top:1px solid var(--line);padding-block:44px calc(44px + env(safe-area-inset-bottom,0px));padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));color:var(--mut);font-size:14.5px}
+footer .in{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:space-between;align-items:center}
+footer .links{display:flex;flex-wrap:wrap;gap:6px 18px}
+footer .links a{color:#dbe6f3;text-decoration:none;min-height:36px;display:inline-flex;align-items:center}
+@media(max-width:640px){nav.menu a:not(:last-child){display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+.app .ico.png{background:none;box-shadow:none;filter:drop-shadow(0 8px 14px rgba(0,0,0,.4));border-radius:0;overflow:visible}
+.hero .note{color:#eef5fc;text-shadow:0 1px 3px rgba(7,26,58,.75)}
+@media(max-width:480px){header nav.menu:not([id]){display:none}nav.menu:not([id])+.lang{margin-left:auto}}
+.lang{flex:none;color:#dbe6f3;text-decoration:none;font-weight:700;font-size:14px;min-width:44px;min-height:44px;border:1px solid var(--line);border-radius:12px;display:grid;place-items:center;padding:0 10px}
+.lang:hover{background:rgba(255,255,255,.08)}
+</style>
+</head>
+<body>
+<div class="sfondo" aria-hidden="true"></div>
+
+<header>
+ <div class="in">
+  <a class="brand" href="#top"><img src="../img/marchio.webp" alt="" width="46" height="46"><span>AvioLab Studio <small>Aviation apps</small></span></a>
+  <nav class="menu" aria-label="Sections">
+   <a href="#app">Our apps</a><a href="#studio">The studio</a><a href="#contatti">Contact</a>
+  </nav>
+  <a class="lang" href="../index.html" hreflang="it" lang="it" aria-label="Versione italiana">IT</a>
+ </div>
+</header>
+
+<section class="hero band" id="top">
+ <div class="in">
+  <div>
+   <h1>Apps for pilots <span>and future pilots.</span></h1>
+   <p class="lead">Made for people who fly for the love of it, as we do.</p>
+   <div class="cta">
+    <a class="btn gold" href="#app">See the apps</a>
+    <a class="btn line" href="mailto:aviolabstudio@gmail.com">Email us</a>
+   </div>
+  </div>
+  <img class="patch" src="../img/logo.webp" alt="AvioLab Studio logo" width="720" height="720">
+ </div>
+</section>
+
+<section class="band" id="app">
+ <div class="in">
+  <div class="kicker">Our apps</div>
+  <h2>From ground school to flight preparation.</h2>
+  <p class="lead">Two apps for theory study, one for the Italian VDS certificate and one for the private pilot licence, one for radiotelephony and one, AvioKit, for flight preparation. VDS Flight Academy, PPL Flight Academy and RadioFlight are coming to the App Store in Italy.</p>
+  <div class="apps">
+   <article class="app main">
+    <div class="top">
+     <div class="ico"><img src="../vds-flight-academy/img/logo.webp" alt="VDS Flight Academy icon" width="76" height="76"></div>
+     <div><h3>VDS Flight Academy</h3><small>Italian microlight theory · iPhone and iPad</small></div>
+    </div>
+    <span class="pill">App Store · coming soon in Italy</span>
+    <p>Preparation for the theory exam of the Italian VDS certificate, the qualification for recreational microlight flying: lessons in ten subjects, over 900 questions with explanations and a timed mock exam.</p>
+    <ul>
+     <li>70-question mock exam, with no more than 7 mistakes allowed</li>
+     <li>Questions you get wrong come back at intervals until you have mastered them</li>
+     <li>Content available in Italian and English</li>
+    </ul>
+    <div class="cta" style="margin-top:4px"><a class="btn gold" href="vds-flight-academy/index.html">Learn more</a></div>
+   </article>
+   <article class="app main">
+    <div class="top">
+     <div class="ico"><img src="../ppl-flight-academy/img/logo.webp" alt="PPL Flight Academy icon" width="76" height="76"></div>
+     <div><h3>PPL Flight Academy</h3><small>PPL(A) theory, in Italian · iPhone and iPad</small></div>
+    </div>
+    <span class="pill">Coming to the App Store</span>
+    <p>Theory preparation for the private pilot licence for aeroplanes: lessons in all nine subjects, 1,200 original questions with explanations and a timed mock exam. The app is in Italian.</p>
+    <ul>
+     <li>120-question mock exam, with a 75% pass mark in every subject</li>
+     <li>A source for further reading with every answer</li>
+     <li>Free 1-day trial, then a single purchase</li>
+    </ul>
+    <div class="cta" style="margin-top:4px"><a class="btn gold" href="ppl-flight-academy/index.html">Learn more</a></div>
+   </article>
+   <article class="app main">
+    <div class="top">
+     <div class="ico"><img src="../radioflight/img/logo.webp" alt="RadioFlight icon" width="76" height="76"></div>
+     <div><h3>RadioFlight™</h3><small>Aviation radiotelephony · iPhone</small></div>
+    </div>
+    <span class="pill">App Store · coming soon in Italy</span>
+    <p>For VDS and PPL students and pilots who want to become fluent on the radio. Choose a scenario, hold down the button and transmit as the pilot; the app replies as the tower, the AFIS unit or other traffic.</p>
+    <ul>
+     <li>13 scenarios, in Italian and English</li>
+     <li>Traffic circuit, controlled airspace, navigation, radio failure and emergencies</li>
+     <li>Calls are corrected at the end, and you repeat only those that need work</li>
+     <li>One free trial call, then €4.99 a month or €29.99 a year</li>
+    </ul>
+    <div class="cta" style="margin-top:4px"><a class="btn gold" href="radioflight/index.html">Learn more</a></div>
+   </article>
+   <article class="app soon">
+    <div class="top">
+     <div class="ico png"><img src="../img/aviokit.webp" alt="AvioKit icon" width="76" height="76"></div>
+     <div><h3>AvioKit</h3><small>Flight preparation · iPhone and iPad</small></div>
+    </div>
+    <span class="pill dev">Coming soon</span>
+    <p>The calculations and checks that come before a flight, brought together. Choose your aircraft from 30 models, from the Tecnam P92 to the Cessna 172, verify its data against the flight manual and plan the route. If yours is not listed, you can enter it manually.</p>
+    <ul>
+     <li>Mass and balance for take-off and return, with the envelope</li>
+     <li>Take-off and landing distances compared with the runway available</li>
+     <li>VFR route with navlog, fuel and radio plan; over 5,000 European aerodromes, available offline</li>
+     <li>Downloadable VFR chart with your route and position; it is not a primary source for navigation</li>
+     <li>METARs and TAFs explained in Italian or English, with the original text</li>
+     <li>NOTAM pasted in by the pilot and filtered by route and time</li>
+     <li>A traffic light that sums up every check; it is not a clearance to fly, the pilot decides</li>
+     <li>Logbook with totals and requirements, expiry dates and checklists; it does not replace the official logbook</li>
+     <li>E6-B flight computer</li>
+    </ul>
+    <div class="cta" style="margin-top:4px"><a class="btn gold" href="aviokit/index.html">Learn more</a><a class="btn line" href="mailto:aviolabstudio@gmail.com?subject=AvioKit%3A%20let%20me%20know%20when%20it%20is%20out">Notify me at launch</a></div>
+    <p style="font-size:13.5px">AvioKit is an aid to flight preparation and does not replace the flight manual or the aeronautical information in force. Aircraft data and frequencies must always be verified. Every decision rests with the pilot in command. Aircraft names are trademarks of their respective owners.</p>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="studio">
+ <div class="in">
+  <div class="kicker">The studio</div>
+  <h2>About us.</h2>
+  <p class="lead">AvioLab Studio is a small Italian studio that develops apps for pilots and for those training to become one. If you find an inaccuracy in a question or a calculation, let us know and we will check it.</p>
+  <div class="values">
+   <div class="val"><b>The questions</b><span>They are written for studying the topics in the syllabus. The questions in the exam may be different.</span></div>
+   <div class="val"><b>No advertising</b><span>The apps carry no ads and do not track the people who use them.</span></div>
+   <div class="val"><b>Your data</b><span>No account is required. What you enter in the apps stays on your device and is not sent to us; AvioKit can also copy it to your private iCloud, if sync is on. In RadioFlight your voice is transcribed by the iPhone or, when the device cannot do so by itself, by Apple's servers.</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="contatti">
+ <div class="in">
+  <div class="kicker">Contact</div>
+  <h2>Get in touch.</h2>
+  <p class="lead">To report an inaccuracy, suggest an app or tell us about your flight school.</p>
+  <div class="contacts">
+   <div class="ct"><span>Email</span><b><a href="mailto:aviolabstudio@gmail.com">aviolabstudio@gmail.com</a></b></div>
+  </div>
+ </div>
+</section>
+
+<footer>
+ <div class="in">
+  <span>© 2026 AvioLab Studio</span>
+  <div class="links">
+   <a href="vds-flight-academy/index.html">VDS Flight Academy</a><a href="ppl-flight-academy/index.html">PPL Flight Academy</a><a href="radioflight/index.html">RadioFlight</a><a href="aviokit/index.html">AvioKit</a><a href="../privacy.html#en">Website privacy</a><a href="#contatti">Contact</a>
+  </div>
+ </div>
+</footer>
+</body>
+</html>

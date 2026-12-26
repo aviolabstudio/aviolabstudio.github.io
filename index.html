@@ -4,9 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>AvioLab Studio</title>
-<meta name="description" content="AvioLab Studio fa app per il volo: VDS Flight Academy per la teoria dell'attestato VDS italiano, PPL Flight Academy per la licenza di pilota privato, RadioFlight per la fonia e AvioKit, in arrivo, per preparare il volo.">
+<meta name="description" content="AvioLab Studio sviluppa app per l'aviazione civile: VDS Flight Academy per la teoria dell'attestato VDS italiano, PPL Flight Academy per la licenza di pilota privato, RadioFlight per la fonia aeronautica e AvioKit, in arrivo, per la preparazione del volo.">
 <meta name="theme-color" content="#071a3a">
 <link rel="canonical" href="https://aviolabstudio.github.io/">
+<link rel="alternate" hreflang="it" href="https://aviolabstudio.github.io/">
+<link rel="alternate" hreflang="en" href="https://aviolabstudio.github.io/en/">
+<link rel="alternate" hreflang="x-default" href="https://aviolabstudio.github.io/en/">
 <meta property="og:title" content="AvioLab Studio">
 <meta property="og:description" content="App per piloti e futuri piloti.">
 <meta property="og:type" content="website">
@@ -101,6 +104,10 @@ footer .links a{color:#dbe6f3;text-decoration:none;min-height:36px;display:inlin
 @media(max-width:640px){nav.menu a:not(:last-child){display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
 .app .ico.png{background:none;box-shadow:none;filter:drop-shadow(0 8px 14px rgba(0,0,0,.4));border-radius:0;overflow:visible}
+.hero .note{color:#eef5fc;text-shadow:0 1px 3px rgba(7,26,58,.75)}
+@media(max-width:480px){header nav.menu:not([id]){display:none}nav.menu:not([id])+.lang{margin-left:auto}}
+.lang{flex:none;color:#dbe6f3;text-decoration:none;font-weight:700;font-size:14px;min-width:44px;min-height:44px;border:1px solid var(--line);border-radius:12px;display:grid;place-items:center;padding:0 10px}
+.lang:hover{background:rgba(255,255,255,.08)}
 </style>
 </head>
 <body>
@@ -108,10 +115,11 @@ footer .links a{color:#dbe6f3;text-decoration:none;min-height:36px;display:inlin
 
 <header>
  <div class="in">
-  <a class="brand" href="#top"><img src="img/marchio.webp" alt="" width="46" height="46"><span>AvioLab Studio <small>App per il volo</small></span></a>
+  <a class="brand" href="#top"><img src="img/marchio.webp" alt="" width="46" height="46"><span>AvioLab Studio <small>App per l'aviazione</small></span></a>
   <nav class="menu" aria-label="Sezioni">
    <a href="#app">Le nostre app</a><a href="#studio">Lo studio</a><a href="#contatti">Contatti</a>
   </nav>
+  <a class="lang" href="en/index.html" hreflang="en" lang="en" aria-label="English version">EN</a>
  </div>
 </header>
 
@@ -121,7 +129,7 @@ footer .links a{color:#dbe6f3;text-decoration:none;min-height:36px;display:inlin
    <h1>App per piloti <span>e futuri piloti.</span></h1>
    <p class="lead">Create per chi vola per passione, come noi.</p>
    <div class="cta">
-    <a class="btn gold" href="#app">Vedi le app</a>
+    <a class="btn gold" href="#app">Scopri le app</a>
     <a class="btn line" href="mailto:aviolabstudio@gmail.com">Scrivici</a>
    </div>
   </div>
@@ -132,8 +140,8 @@ footer .links a{color:#dbe6f3;text-decoration:none;min-height:36px;display:inlin
 <section class="band" id="app">
  <div class="in">
   <div class="kicker">Le nostre app</div>
-  <h2>Quattro app, per ora.</h2>
-  <p class="lead">VDS Flight Academy è in arrivo sull'App Store in Italia, e arriva anche PPL Flight Academy per la licenza di pilota privato. RadioFlight, per la fonia, è in arrivo in Italia. La quarta è AvioKit, per preparare il volo.</p>
+  <h2>Dalla teoria alla preparazione del volo.</h2>
+  <p class="lead">Due app per lo studio della teoria, dedicate all'attestato VDS e alla licenza di pilota privato, una per la fonia aeronautica e una, AvioKit, per la preparazione del volo. VDS Flight Academy, PPL Flight Academy e RadioFlight sono in arrivo sull'App Store in Italia.</p>
   <div class="apps">
    <article class="app main">
     <div class="top">
@@ -141,27 +149,27 @@ footer .links a{color:#dbe6f3;text-decoration:none;min-height:36px;display:inlin
      <div><h3>VDS Flight Academy</h3><small>Teoria del volo da diporto · iPhone e iPad</small></div>
     </div>
     <span class="pill">App Store · in arrivo in Italia</span>
-    <p>Per chi deve dare l'esame di teoria dell'attestato VDS italiano. Ci sono le lezioni di dieci materie, oltre 900 domande con la spiegazione e la simulazione a tempo.</p>
+    <p>Per la preparazione all'esame di teoria dell'attestato VDS italiano: lezioni su dieci materie, oltre 900 domande corredate di spiegazione e simulazione d'esame a tempo.</p>
     <ul>
-     <li>La simulazione ha 70 domande e ammette al massimo 7 errori</li>
-     <li>Le domande sbagliate ritornano a intervalli, finché non le sai</li>
-     <li>Si può studiare in italiano o in inglese</li>
+     <li>Simulazione di 70 domande, con un massimo di 7 errori ammessi</li>
+     <li>Le domande errate vengono riproposte a intervalli, fino a completa assimilazione</li>
+     <li>Contenuti disponibili in italiano e in inglese</li>
     </ul>
-    <div class="cta" style="margin-top:4px"><a class="btn gold" href="vds-flight-academy/index.html">Vai alla pagina dell'app</a></div>
+    <div class="cta" style="margin-top:4px"><a class="btn gold" href="vds-flight-academy/index.html">Approfondisci</a></div>
    </article>
    <article class="app main">
     <div class="top">
      <div class="ico"><img src="ppl-flight-academy/img/logo.webp" alt="Icona di PPL Flight Academy" width="76" height="76"></div>
      <div><h3>PPL Flight Academy</h3><small>Teoria per la licenza PPL(A) · iPhone e iPad</small></div>
     </div>
-    <span class="pill">In arrivo su App Store</span>
-    <p>Per chi studia da pilota privato di aeroplano. Ci sono le lezioni delle nove materie, 1.200 domande originali con la spiegazione e la simulazione a tempo.</p>
+    <span class="pill">In arrivo sull'App Store</span>
+    <p>Per la preparazione teorica alla licenza di pilota privato di velivolo: lezioni sulle nove materie, 1.200 domande originali corredate di spiegazione e simulazione d'esame a tempo.</p>
     <ul>
-     <li>La simulazione ha 120 domande e chiede il 75% in ogni materia</li>
-     <li>Sotto ogni risposta c'è la fonte da approfondire</li>
-     <li>Si prova gratis per 1 giorno, poi un solo acquisto</li>
+     <li>Simulazione di 120 domande, con soglia del 75% in ciascuna materia</li>
+     <li>Per ogni risposta è indicata la fonte da approfondire</li>
+     <li>Prova gratuita di 1 giorno, poi un unico acquisto</li>
     </ul>
-    <div class="cta" style="margin-top:4px"><a class="btn gold" href="ppl-flight-academy/index.html">Vai alla pagina dell'app</a></div>
+    <div class="cta" style="margin-top:4px"><a class="btn gold" href="ppl-flight-academy/index.html">Approfondisci</a></div>
    </article>
    <article class="app main">
     <div class="top">
@@ -169,35 +177,35 @@ footer .links a{color:#dbe6f3;text-decoration:none;min-height:36px;display:inlin
      <div><h3>RadioFlight™</h3><small>Fonia aeronautica · iPhone</small></div>
     </div>
     <span class="pill">App Store · in arrivo in Italia</span>
-    <p>Per allievi e piloti VDS e PPL che vogliono prendere confidenza con la radio. Tu sei il pilota: scegli uno scenario, tieni premuto il pulsante e parli. L'app fa la torre, l'AFIS o gli altri aerei.</p>
+    <p>Per allievi e piloti VDS e PPL che desiderano acquisire padronanza delle comunicazioni radio. Si sceglie uno scenario e si trasmette a voce, nel ruolo del pilota, tenendo premuto il pulsante; l'app risponde come torre, AFIS o altro traffico.</p>
     <ul>
      <li>13 scenari, in italiano e in inglese</li>
-     <li>Circuito, spazi controllati, navigazione, avaria radio ed emergenze</li>
-     <li>Alla fine corregge le chiamate e ti fa ripetere solo quelle da migliorare</li>
+     <li>Circuito, spazi aerei controllati, navigazione, avaria radio ed emergenze</li>
+     <li>Al termine le chiamate vengono corrette e si ripetono solo quelle da perfezionare</li>
      <li>Una chiamata di prova gratuita, poi 4,99 € al mese o 29,99 € all'anno</li>
     </ul>
-    <div class="cta" style="margin-top:4px"><a class="btn gold" href="radioflight/index.html">Vai alla pagina dell'app</a></div>
+    <div class="cta" style="margin-top:4px"><a class="btn gold" href="radioflight/index.html">Approfondisci</a></div>
    </article>
    <article class="app soon">
     <div class="top">
      <div class="ico png"><img src="img/aviokit.webp" alt="Icona di AvioKit" width="76" height="76"></div>
-     <div><h3>AvioKit</h3><small>Preparazione al volo · iPhone e iPad</small></div>
+     <div><h3>AvioKit</h3><small>Preparazione del volo · iPhone e iPad</small></div>
     </div>
     <span class="pill dev">In arrivo</span>
-    <p>I conti da fare prima di andare in volo, in un posto solo. Scegli l'aereo fra 30 modelli, dal Tecnam P92 al Cessna 172, controlli i valori con il tuo manuale di volo e prepari la rotta. Se il tuo aereo non c'è, lo aggiungi a mano.</p>
+    <p>Riunisce i calcoli e le verifiche che precedono il volo. Selezioni il velivolo fra 30 modelli, dal Tecnam P92 al Cessna 172, ne verifichi i dati sul manuale di volo e pianifichi la rotta. Se il tuo velivolo non è in elenco, puoi inserirlo manualmente.</p>
     <ul>
-     <li>Massa e baricentro al decollo e al rientro, con l'inviluppo</li>
-     <li>Distanze di decollo e atterraggio confrontate con la pista</li>
-     <li>Rotta VFR con navlog, carburante e piano radio; oltre 5.000 aeroporti europei anche senza rete</li>
-     <li>Carta VFR da scaricare, con la rotta e la tua posizione; non è una fonte primaria per la navigazione</li>
-     <li>METAR e TAF spiegati in italiano o in inglese, con il testo originale</li>
-     <li>I NOTAM li incolli tu, e l'app li filtra per rotta e orario</li>
-     <li>Un semaforo che riassume tutti i controlli; non autorizza il volo, decide il pilota</li>
-     <li>Libretto con totali e requisiti, scadenze e check-list; non sostituisce il libretto ufficiale</li>
-     <li>Regolo E6-B</li>
+     <li>Massa e centraggio al decollo e al rientro, con l'inviluppo</li>
+     <li>Distanze di decollo e atterraggio a confronto con la pista disponibile</li>
+     <li>Rotta VFR con navlog, carburante e piano radio; oltre 5.000 aeroporti europei consultabili anche offline</li>
+     <li>Carta VFR scaricabile, con rotta e posizione; non è una fonte primaria per la navigazione</li>
+     <li>METAR e TAF interpretati in italiano o in inglese, accanto al testo originale</li>
+     <li>NOTAM incollati dal pilota e filtrati per rotta e orario</li>
+     <li>Un semaforo che sintetizza l'esito di tutti i controlli; non autorizza il volo, la decisione spetta al pilota</li>
+     <li>Libretto di volo con totali e requisiti, scadenze e check-list; non sostituisce il libretto ufficiale</li>
+     <li>Regolo calcolatore E6-B</li>
     </ul>
-    <div class="cta" style="margin-top:4px"><a class="btn gold" href="aviokit/index.html">Vai alla pagina dell'app</a><a class="btn line" href="mailto:aviolabstudio@gmail.com?subject=AvioKit%3A%20avvisatemi%20quando%20%C3%A8%20pronta">Avvisami quando è pronta</a></div>
-    <p style="font-size:13.5px">AvioKit aiuta a preparare il volo, ma non sostituisce il manuale di volo né le informazioni aeronautiche in vigore. Valori degli aerei e frequenze vanno sempre controllati. La decisione resta al pilota in comando. I nomi degli aerei sono marchi dei rispettivi titolari.</p>
+    <div class="cta" style="margin-top:4px"><a class="btn gold" href="aviokit/index.html">Approfondisci</a><a class="btn line" href="mailto:aviolabstudio@gmail.com?subject=AvioKit%3A%20avviso%20di%20uscita">Avvisami al lancio</a></div>
+    <p style="font-size:13.5px">AvioKit è un ausilio alla preparazione del volo e non sostituisce il manuale di volo né le informazioni aeronautiche in vigore. I dati dei velivoli e le frequenze vanno sempre verificati. Ogni decisione spetta al pilota in comando. I nomi dei velivoli sono marchi dei rispettivi titolari.</p>
    </article>
   </div>
  </div>
@@ -207,11 +215,11 @@ footer .links a{color:#dbe6f3;text-decoration:none;min-height:36px;display:inlin
  <div class="in">
   <div class="kicker">Lo studio</div>
   <h2>Chi siamo.</h2>
-  <p class="lead">Un piccolo studio italiano che fa app per piloti e per chi studia per diventarlo. Se in una domanda o in un calcolo trovi qualcosa che non torna, scrivici e lo controlliamo.</p>
+  <p class="lead">AvioLab Studio è un piccolo studio italiano che sviluppa app per piloti e per chi si prepara a diventarlo. Se in una domanda o in un calcolo riscontri un'inesattezza, segnalacela: la verificheremo.</p>
   <div class="values">
-   <div class="val"><b>Le domande</b><span>Servono a studiare gli argomenti del programma. All'esame possono essere diverse.</span></div>
-   <div class="val"><b>La pubblicità</b><span>Non c'è, e le app non tracciano chi le usa.</span></div>
-   <div class="val"><b>I tuoi dati</b><span>Non serve un account. Quello che inserisci nelle app resta sul tuo dispositivo e noi non lo riceviamo. In RadioFlight la voce la trascrive l'iPhone o, se non può farlo da solo, Apple sui suoi server. AvioKit può copiarlo anche nel tuo iCloud privato, se la sincronizzazione è attiva.</span></div>
+   <div class="val"><b>Le domande</b><span>Sono concepite per lo studio degli argomenti in programma. I quesiti d'esame possono essere diversi.</span></div>
+   <div class="val"><b>Nessuna pubblicità</b><span>Le app non contengono annunci e non tracciano chi le utilizza.</span></div>
+   <div class="val"><b>I tuoi dati</b><span>Non è richiesto alcun account. Quanto inserisci nelle app resta sul tuo dispositivo e non ci viene trasmesso; AvioKit può copiarlo anche nel tuo iCloud privato, se la sincronizzazione è attiva. In RadioFlight la voce è trascritta dall'iPhone o, quando il dispositivo non può farlo autonomamente, dai server di Apple.</span></div>
   </div>
  </div>
 </section>
@@ -219,8 +227,8 @@ footer .links a{color:#dbe6f3;text-decoration:none;min-height:36px;display:inlin
 <section class="band" id="contatti">
  <div class="in">
   <div class="kicker">Contatti</div>
-  <h2>Scrivici.</h2>
-  <p class="lead">Per segnalare un errore, proporre un'app o parlarci della tua scuola di volo.</p>
+  <h2>Contattaci.</h2>
+  <p class="lead">Per segnalare un'inesattezza, proporre un'app o presentarci la tua scuola di volo.</p>
   <div class="contacts">
    <div class="ct"><span>Email</span><b><a href="mailto:aviolabstudio@gmail.com">aviolabstudio@gmail.com</a></b></div>
   </div>

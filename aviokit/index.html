@@ -4,14 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>AvioKit</title>
-<meta name="description" content="App per iPhone e iPad per preparare il volo: massa e baricentro, distanze di pista, rotta VFR con navlog e carburante, carta VFR, METAR, TAF, NOTAM, libretto e scadenze.">
+<meta name="description" content="App per iPhone e iPad dedicata alla preparazione del volo: massa e centraggio, distanze di decollo e atterraggio, rotta VFR con navlog e carburante, carta VFR, METAR, TAF, NOTAM, libretto di volo e scadenze.">
 <meta name="theme-color" content="#071a3a">
 <meta property="og:title" content="AvioKit">
-<meta property="og:description" content="Massa e baricentro, distanze di pista, rotta VFR e meteo, su iPhone e iPad.">
+<meta property="og:description" content="Massa e centraggio, distanze di decollo e atterraggio, rotta VFR e meteo, su iPhone e iPad.">
 <meta property="og:image" content="https://aviolabstudio.github.io/aviokit/img/anteprima.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <link rel="canonical" href="https://aviolabstudio.github.io/aviokit/">
+<link rel="alternate" hreflang="it" href="https://aviolabstudio.github.io/aviokit/">
+<link rel="alternate" hreflang="en" href="https://aviolabstudio.github.io/en/aviokit/">
+<link rel="alternate" hreflang="x-default" href="https://aviolabstudio.github.io/en/aviokit/">
 <link rel="icon" type="image/png" href="img/favicon.png">
 <link rel="apple-touch-icon" href="img/icon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -177,18 +180,23 @@ footer .links a{color:#dbe6f3;text-decoration:none;min-height:36px;display:inlin
 .avviso{background:#fff;border:1px solid #e3cf9d;border-left:5px solid var(--gold);border-radius:14px;padding:16px 20px;margin-top:30px;max-width:820px;color:#33465f}
 @media(max-width:860px){.hero .icona{max-width:260px}}
 @media(max-width:480px){.subj.aerei{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.hero .note{color:#eef5fc;text-shadow:0 1px 3px rgba(7,26,58,.75)}
+@media(max-width:480px){header nav.menu:not([id]){display:none}nav.menu:not([id])+.lang{margin-left:auto}}
+.lang{flex:none;color:#dbe6f3;text-decoration:none;font-weight:700;font-size:14px;min-width:44px;min-height:44px;border:1px solid var(--line);border-radius:12px;display:grid;place-items:center;padding:0 10px}
+.lang:hover{background:rgba(255,255,255,.08)}
 </style>
 </head>
 <body>
 
 <header>
  <div class="in">
-  <a class="brand" href="#top"><img src="img/logo.webp" alt="" width="42" height="42"><span>AvioKit <small>Preparazione al volo</small></span></a>
+  <a class="brand" href="#top"><img src="img/logo.webp" alt="" width="42" height="42"><span>AvioKit <small>Preparazione del volo</small></span></a>
   <button id="mbtn" aria-label="Apri il menu" aria-expanded="false" aria-controls="menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   <nav class="menu" id="menu" aria-label="Sezioni">
-   <a href="#app">L'app</a><a href="#schermate">Schermate</a><a href="#aerei">Aerei</a><a href="#chi-siamo">Chi siamo</a><a href="#faq">Domande</a><a href="#contatti">Contatti</a><a href="../index.html">AvioLab Studio</a>
+   <a href="#app">L'app</a><a href="#schermate">Schermate</a><a href="#aerei">Velivoli</a><a href="#chi-siamo">Chi siamo</a><a href="#faq">Domande</a><a href="#contatti">Contatti</a><a href="../index.html">AvioLab Studio</a>
   </nav>
   <a class="btn gold" href="#scarica">In arrivo</a>
+  <a class="lang" href="../en/aviokit/index.html" hreflang="en" lang="en" aria-label="English version">EN</a>
  </div>
 </header>
 
@@ -219,21 +227,21 @@ footer .links a{color:#dbe6f3;text-decoration:none;min-height:36px;display:inlin
   <div>
    <div class="badge-logo"><img src="img/logo.webp" alt="Logo AvioKit" width="86" height="86"><b>AvioKit <small>App per iPhone e iPad</small></b></div>
    <h1>Prepara il volo <span>su iPhone e iPad.</span></h1>
-   <p class="lead">Massa e baricentro, distanze di pista, rotta, carburante e meteo: i conti che fai prima di andare in volo, in un'app sola. Scegli l'aereo, controlli i valori con il tuo manuale e parti da lì.</p>
+   <p class="lead">Massa e centraggio, distanze di decollo e atterraggio, rotta, carburante e meteo: i calcoli e le verifiche che precedono il volo, riuniti in un'unica app. Si seleziona il velivolo, se ne confrontano i dati con il manuale di volo e si procede con la pianificazione.</p>
    <div class="cta">
-    <a class="btn gold" href="#scarica"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.6c0-2.5 2-3.6 2.1-3.7-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.8.9s-2-.9-3.3-.9C6.1 7 4.5 8 3.6 9.6c-1.9 3.3-.5 8.1 1.3 10.8.9 1.3 2 2.8 3.4 2.7 1.4-.1 1.9-.9 3.5-.9s2.1.9 3.5.9 2.4-1.4 3.2-2.7c1-1.5 1.4-3 1.4-3.1-.1 0-2.7-1-2.7-4.1zM14 5.1c.7-.9 1.2-2.1 1.1-3.3-1 0-2.3.7-3 1.6-.7.8-1.3 2-1.1 3.2 1.2.1 2.3-.6 3-1.5z"/></svg>In arrivo su App Store</a>
-    <a class="btn line" href="#app">Guarda cosa fa</a>
+    <a class="btn gold" href="#scarica"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.6c0-2.5 2-3.6 2.1-3.7-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.8.9s-2-.9-3.3-.9C6.1 7 4.5 8 3.6 9.6c-1.9 3.3-.5 8.1 1.3 10.8.9 1.3 2 2.8 3.4 2.7 1.4-.1 1.9-.9 3.5-.9s2.1.9 3.5.9 2.4-1.4 3.2-2.7c1-1.5 1.4-3 1.4-3.1-.1 0-2.7-1-2.7-4.1zM14 5.1c.7-.9 1.2-2.1 1.1-3.3-1 0-2.3.7-3 1.6-.7.8-1.3 2-1.1 3.2 1.2.1 2.3-.6 3-1.5z"/></svg>In arrivo sull'App Store</a>
+    <a class="btn line" href="#app">Scopri le funzioni</a>
    </div>
-   <p class="note">AvioKit aiuta a preparare il volo. La decisione resta al pilota in comando.</p>
+   <p class="note">AvioKit è un ausilio alla preparazione del volo. Ogni decisione spetta al pilota in comando.</p>
   </div>
   <img class="icona" src="img/logo.webp" alt="Icona di AvioKit" width="720" height="720">
  </div>
  <div class="in solo">
   <div class="stats">
-   <div><b>30</b><span>modelli di aerei, e puoi aggiungere il tuo</span></div>
-   <div><b>5.577</b><span>aeroporti europei, anche senza rete</span></div>
+   <div><b>30</b><span>modelli di velivoli, con la possibilità di aggiungere il proprio</span></div>
+   <div><b>5.577</b><span>aeroporti europei, consultabili anche offline</span></div>
    <div><b>2</b><span>lingue: italiano e inglese</span></div>
-   <div><b>17</b><span>la versione di iOS e iPadOS da cui funziona</span></div>
+   <div><b>17</b><span>versione minima di iOS e iPadOS richiesta</span></div>
   </div>
  </div>
 </section>
@@ -241,21 +249,21 @@ footer .links a{color:#dbe6f3;text-decoration:none;min-height:36px;display:inlin
 <section class="band" id="app">
  <div class="in">
   <div class="kicker">L'app</div>
-  <h2>Cosa fa.</h2>
-  <p class="lead">Ogni controllo ha il suo risultato, così vedi subito quale va rivisto.</p>
+  <h2>Le funzioni.</h2>
+  <p class="lead">Ogni controllo restituisce un esito distinto, così da individuare immediatamente gli aspetti da riesaminare.</p>
   <div class="grid">
-   <div class="card larga"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="2.5" width="8" height="19" rx="3"/><circle cx="12" cy="7" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="12" cy="17" r="1.6"/></svg></i><div><h3>Il semaforo del volo</h3><p>Mette insieme centraggio, rotta e carburante, piste e vento, meteo, NOTAM incollati, scadenze e passeggero, e ti dà un esito solo. Se manca qualcosa dice «Dati insufficienti». Lo puoi mandare all'istruttore come testo o PDF. Non autorizza il volo: decide il pilota in comando.</p></div></div>
-   <div class="card"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16M7 20h10M5 8h14M5 8l-2.5 6h5zM19 8l-2.5 6h5z"/></svg></i><h3>Massa e baricentro</h3><p>Al decollo e al rientro, con l'inviluppo dell'aereo.</p></div>
-   <div class="card"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18M5 16l14-5M8 20v-2M12 20v-2M16 20v-2"/></svg></i><h3>Distanze di pista</h3><p>Decollo e atterraggio con i dati che inserisci dal manuale, confrontati con la pista che hai davanti.</p></div>
-   <div class="card"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="18" r="2"/><circle cx="19" cy="6" r="2"/><path d="M7 18h6a3 3 0 0 0 0-6h-2a3 3 0 0 1 0-6h6"/></svg></i><h3>Rotta VFR</h3><p>Navlog, carburante e piano radio. Gli aeroporti sono già nell'app.</p></div>
-   <div class="card"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9h11a3 3 0 1 0-3-3M3 15h15a3 3 0 1 1-3 3M3 12h8"/></svg></i><h3>METAR e TAF</h3><p>L'app li scarica e li spiega in italiano o in inglese. Il testo originale resta sempre leggibile.</p></div>
-   <div class="card"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M8.5 12.5l2.2 2.2 4.8-4.8"/></svg></i><h3>NOTAM</h3><p>Li incolli tu, e l'app mette da parte quelli fuori rotta o fuori orario. Li puoi sempre riaprire, con il motivo dell'esclusione.</p></div>
-   <div class="card"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 3v4M21 12h-4M12 21v-4M3 12h4"/></svg></i><h3>E6-B</h3><p>Il regolo di sempre, senza doverlo cercare in borsa.</p></div>
-   <div class="card larga"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2zM9 4v14M15 6v14"/></svg></i><div><h3>Carta VFR</h3><p>Scarichi la carta VFR di open flightmaps (274 MB) e poi la guardi anche senza rete, con sopra la rotta e la tua posizione. Quando la carta scade, l'app ti avvisa. Non è una fonte primaria per la navigazione: confrontala con AIP, NOTAM e carte ufficiali.</p></div></div>
-   <div class="card larga"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM4 17.5h14M9 7.5h5"/></svg></i><div><h3>Libretto e requisiti</h3><p>Scrivi i voli, riporti le ore dal libretto di carta e trovi i totali già fatti. Li esporti in CSV o PDF. L'app conta anche quanto ti manca per i requisiti di allievo e attestato VDS, allievo PPL, LAPL e PPL con abilitazione SEP. Guarda solo i voli che hai scritto lì e non certifica nulla. Il libretto ufficiale resta il tuo.</p></div></div>
-   <div class="card"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M4 10h16M8 3v4M16 3v4M9 15l2 2 4-4"/></svg></i><h3>Scadenze</h3><p>Visita medica, assicurazione e le altre date da ricordare. Se lo permetti, l'app ti avvisa.</p></div>
-   <div class="card"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 6h10M10 12h10M10 18h10M4 6l1.2 1.2L7.5 5M4 12l1.2 1.2L7.5 11M4 18l1.2 1.2L7.5 17"/></svg></i><h3>Check-list</h3><p>Sono vuote: le scrivi tu, con il manuale del tuo aereo davanti. Quelle di emergenza stanno in cima.</p></div>
-   <div class="card"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v11M8 10l4 4 4-4M4 17v3h16v-3"/></svg></i><h3>Copia di sicurezza</h3><p>Salvi tutto in un file. Prima di ripristinarlo vedi quante voci sono da aggiungere e quante sono diverse, tipo per tipo. Il file non è cifrato: tienilo al sicuro.</p></div>
+   <div class="card larga"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="2.5" width="8" height="19" rx="3"/><circle cx="12" cy="7" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="12" cy="17" r="1.6"/></svg></i><div><h3>Il semaforo del volo</h3><p>Integra centraggio, rotta e carburante, piste e vento, meteo, NOTAM incollati, scadenze e passeggero in un unico esito complessivo. Se manca un elemento segnala «Dati insufficienti». Il risultato può essere inviato all'istruttore in formato testo o PDF. Non autorizza il volo: la decisione spetta al pilota in comando.</p></div></div>
+   <div class="card"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16M7 20h10M5 8h14M5 8l-2.5 6h5zM19 8l-2.5 6h5z"/></svg></i><h3>Massa e centraggio</h3><p>Calcolo al decollo e al rientro, con l'inviluppo del velivolo.</p></div>
+   <div class="card"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18M5 16l14-5M8 20v-2M12 20v-2M16 20v-2"/></svg></i><h3>Decollo e atterraggio</h3><p>Distanze calcolate sui dati ricavati dal manuale di volo e confrontate con la pista in uso.</p></div>
+   <div class="card"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="18" r="2"/><circle cx="19" cy="6" r="2"/><path d="M7 18h6a3 3 0 0 0 0-6h-2a3 3 0 0 1 0-6h6"/></svg></i><h3>Rotta VFR</h3><p>Navlog, carburante e piano radio, con gli aeroporti già presenti nell'app.</p></div>
+   <div class="card"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9h11a3 3 0 1 0-3-3M3 15h15a3 3 0 1 1-3 3M3 12h8"/></svg></i><h3>METAR e TAF</h3><p>I bollettini vengono scaricati e interpretati in italiano o in inglese. Il testo originale resta sempre consultabile.</p></div>
+   <div class="card"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M8.5 12.5l2.2 2.2 4.8-4.8"/></svg></i><h3>NOTAM</h3><p>Il pilota li incolla e l'app separa quelli estranei alla rotta o all'orario del volo. Restano sempre consultabili, con il motivo dell'esclusione.</p></div>
+   <div class="card"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 3v4M21 12h-4M12 21v-4M3 12h4"/></svg></i><h3>E6-B</h3><p>Il classico regolo calcolatore, sempre a portata di mano.</p></div>
+   <div class="card larga"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2zM9 4v14M15 6v14"/></svg></i><div><h3>Carta VFR</h3><p>La carta VFR di open flightmaps (274 MB), una volta scaricata, è consultabile anche offline, con la rotta e la posizione in sovrimpressione. L'app ne segnala la scadenza. Non è una fonte primaria per la navigazione: va confrontata con AIP, NOTAM e carte ufficiali.</p></div></div>
+   <div class="card larga"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM4 17.5h14M9 7.5h5"/></svg></i><div><h3>Libretto di volo e requisiti</h3><p>Registri i voli, riporti le ore dal libretto cartaceo e ottieni i totali aggiornati, esportabili in CSV o PDF. L'app calcola inoltre quanto manca al raggiungimento dei requisiti per allievo e attestato VDS, allievo PPL, LAPL e PPL con abilitazione SEP. Il computo considera soltanto i voli registrati nell'app e non ha valore di certificazione. Fa fede il tuo libretto ufficiale.</p></div></div>
+   <div class="card"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M4 10h16M8 3v4M16 3v4M9 15l2 2 4-4"/></svg></i><h3>Scadenze</h3><p>Visita medica, assicurazione e ogni altra data da tenere sotto controllo. Previo consenso, l'app invia un promemoria.</p></div>
+   <div class="card"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 6h10M10 12h10M10 18h10M4 6l1.2 1.2L7.5 5M4 12l1.2 1.2L7.5 11M4 18l1.2 1.2L7.5 17"/></svg></i><h3>Check-list</h3><p>Le compila il pilota, sulla base del manuale del proprio velivolo: l'app non ne contiene di precompilate. Quelle di emergenza figurano in testa all'elenco.</p></div>
+   <div class="card"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v11M8 10l4 4 4-4M4 17v3h16v-3"/></svg></i><h3>Copia di sicurezza</h3><p>L'intero archivio si salva in un unico file. Prima del ripristino l'app indica, per ciascuna categoria, quante voci sono da aggiungere e quante risultano diverse. Il file non è cifrato: va custodito con cura.</p></div>
   </div>
  </div>
 </section>
@@ -263,29 +271,29 @@ footer .links a{color:#dbe6f3;text-decoration:none;min-height:36px;display:inlin
 <section class="band" id="schermate" style="padding-top:0">
  <div class="in">
   <div class="kicker">Schermate</div>
-  <h2>Com'è fatta.</h2>
-  <p class="lead">Se c'è qualcosa da verificare, l'avviso è in alto. L'aereo, i voli, la rotta e il meteo che vedi qui sono dati di esempio.</p>
+  <h2>L'app in dettaglio.</h2>
+  <p class="lead">Gli elementi da verificare sono segnalati in alto. Velivolo, voli, rotta e meteo riprodotti qui sono dati di esempio.</p>
   <div class="gallery" aria-label="Schermate su iPhone, dati di esempio">
    <figure><div class="phone"><img src="img/iphone-volo.webp" alt="Il semaforo del volo su iPhone, con l'esito unico e i singoli controlli" loading="lazy" width="390" height="848"></div><figcaption>Il semaforo del volo</figcaption></figure>
    <figure><div class="phone"><img src="img/iphone-piste.webp" alt="La distanza di decollo su iPhone, con i fattori e il margine" loading="lazy" width="390" height="848"></div><figcaption>La distanza di decollo</figcaption></figure>
-   <figure><div class="phone"><img src="img/iphone-libretto.webp" alt="Il libretto su iPhone, con i totali e i requisiti" loading="lazy" width="390" height="848"></div><figcaption>Il libretto con i requisiti</figcaption></figure>
+   <figure><div class="phone"><img src="img/iphone-libretto.webp" alt="Il libretto di volo su iPhone, con i totali e i requisiti" loading="lazy" width="390" height="848"></div><figcaption>Il libretto di volo con i requisiti</figcaption></figure>
   </div>
   <div class="tablets" aria-label="Schermate su iPad, dati di esempio">
    <figure><div class="tablet"><img src="img/ipad-carta.webp" alt="La carta VFR su iPad con la rotta e l'alternato, © open flightmaps contributors" loading="lazy" width="1400" height="985"></div><figcaption>La carta VFR con la rotta. © open flightmaps contributors</figcaption></figure>
    <figure><div class="tablet"><img src="img/ipad-rotta.webp" alt="La rotta su iPad, con i punti, il navlog e lo schema" loading="lazy" width="1400" height="985"></div><figcaption>La rotta con il navlog</figcaption></figure>
-   <figure><div class="tablet"><img src="img/ipad-meteo.webp" alt="METAR e TAF su iPad, spiegati in italiano sopra il testo originale" loading="lazy" width="1400" height="985"></div><figcaption>METAR e TAF, con il testo originale</figcaption></figure>
-   <figure><div class="tablet"><img src="img/ipad-centraggio.webp" alt="Massa e baricentro su iPad, con il grafico dell'inviluppo" loading="lazy" width="1400" height="985"></div><figcaption>Massa, baricentro e inviluppo</figcaption></figure>
+   <figure><div class="tablet"><img src="img/ipad-meteo.webp" alt="METAR e TAF su iPad, interpretati in italiano sopra il testo originale" loading="lazy" width="1400" height="985"></div><figcaption>METAR e TAF, con il testo originale</figcaption></figure>
+   <figure><div class="tablet"><img src="img/ipad-centraggio.webp" alt="Massa e centraggio su iPad, con il grafico dell'inviluppo" loading="lazy" width="1400" height="985"></div><figcaption>Massa, centraggio e inviluppo</figcaption></figure>
   </div>
  </div>
 </section>
 
 <section class="band light" id="aerei">
  <div class="in">
-  <div class="kicker">Aerei</div>
+  <div class="kicker">Velivoli</div>
   <h2>Trenta modelli, più il tuo.</h2>
-  <p class="lead">Nell'elenco ci sono ultraleggeri e aerei da scuola, in 56 versioni. Fra questi:</p>
+  <p class="lead">L'elenco comprende ultraleggeri e velivoli da addestramento, per un totale di 56 versioni. Fra questi:</p>
   <div class="subj aerei"><div>Tecnam P92</div><div>Tecnam P2002</div><div>Tecnam P2008</div><div>Pipistrel Virus SW 121</div><div>Ikarus C42</div><div>Savannah</div><div>Pioneer 200</div><div>Pioneer 300</div><div>CTLS</div><div>Cessna 152</div><div>Cessna 172</div><div>Diamond DA20</div><div>Diamond DA40</div></div>
-  <p class="avviso"><b>Controlla sempre i valori.</b> Quelli dell'app sono una proposta di partenza: confermali con il manuale di volo e con la pesata del tuo aereo. Se il tuo non è nell'elenco, lo aggiungi a mano.</p>
+  <p class="avviso"><b>I valori vanno sempre verificati.</b> Quelli proposti dall'app costituiscono una base di partenza, da confermare con il manuale di volo e con la pesata del proprio velivolo. I modelli non in elenco si inseriscono manualmente.</p>
  </div>
 </section>
 
@@ -295,28 +303,28 @@ footer .links a{color:#dbe6f3;text-decoration:none;min-height:36px;display:inlin
   <div>
    <div class="kicker">Chi siamo</div>
    <h2>Un'app di AvioLab Studio.</h2>
-   <p class="lead"><a href="../index.html">AvioLab Studio</a> è un piccolo studio indipendente italiano che fa app per piloti e per chi studia per diventarlo.</p>
-   <p class="lead">Se un calcolo non ti torna, o manca il tuo aereo, scrivici.</p>
+   <p class="lead"><a href="../index.html">AvioLab Studio</a> è un piccolo studio indipendente italiano che sviluppa app per piloti e per chi si prepara a diventarlo.</p>
+   <p class="lead">Se riscontri un'incongruenza in un calcolo o il tuo velivolo non è presente, scrivici.</p>
   </div>
  </div>
 </section>
 
 <section class="band" id="faq">
  <div class="in">
-  <div class="kicker">Dubbi</div>
+  <div class="kicker">Chiarimenti</div>
   <h2>Domande frequenti.</h2>
   <div class="faq">
-   <details><summary>Quando esce?</summary><p>È in arrivo su App Store. Se vuoi un avviso quando si può scaricare, scrivici.</p></details>
-   <details><summary>Su quali dispositivi funziona?</summary><p>Su iPhone e iPad con iOS o iPadOS 17 o successivi.</p></details>
-   <details><summary>Il mio aereo non c'è. Posso usarla lo stesso?</summary><p>Sì. Lo aggiungi a mano con i dati del suo manuale di volo.</p></details>
-   <details><summary>Posso fidarmi dei valori già inseriti?</summary><p>Prendili come punto di partenza. Due aerei dello stesso modello possono avere pesi e dati diversi, quindi confermali con il manuale e la pesata del tuo.</p></details>
-   <details><summary>Funziona senza connessione?</summary><p>I calcoli e gli aeroporti sì, e anche la carta VFR dopo che l'hai scaricata. La mappa Apple che sta sotto può avere bisogno della rete, che serve anche per METAR e TAF, per scaricare la carta e per la sincronizzazione con iCloud.</p></details>
-   <details><summary>Le frequenze degli aeroporti sono aggiornate?</summary><p>Possono non esserlo. Prima del volo controllale sulle pubblicazioni aeronautiche in vigore.</p></details>
-   <details><summary>L'app scarica i NOTAM?</summary><p>No, li incolli tu. L'app li separa per rotta e orario. Quelli esclusi restano nell'elenco «esclusi dal filtro», con il motivo, e li puoi riaprire quando vuoi.</p></details>
-   <details><summary>Che fine fanno i miei dati?</summary><p>Restano sul tuo dispositivo e, se la sincronizzazione è attiva, nel tuo iCloud privato. Noi non li riceviamo. I dettagli sono nella <a href="privacy.html">privacy</a>.</p></details>
-   <details><summary>Se il semaforo è verde posso partire?</summary><p>Vuol dire che l'app non ha trovato problemi nei dati che ha. Non è un'autorizzazione: controlla con il manuale e le informazioni in vigore, poi decidi tu.</p></details>
-   <details><summary>Il libretto dell'app vale come quello ufficiale?</summary><p>No. Ti serve per tenere i conti e averli sempre con te. Anche i requisiti sono un promemoria, calcolato solo sui voli scritti nell'app.</p></details>
-   <details><summary>Sostituisce il manuale di volo?</summary><p>No. Aiuta a preparare il volo, ma fanno fede il manuale e le informazioni aeronautiche in vigore. La decisione resta al pilota in comando.</p></details>
+   <details><summary>Quando sarà disponibile?</summary><p>È in arrivo sull'App Store. Se desideri un avviso non appena sarà scaricabile, scrivici.</p></details>
+   <details><summary>Con quali dispositivi è compatibile?</summary><p>Con iPhone e iPad dotati di iOS o iPadOS 17 o versioni successive.</p></details>
+   <details><summary>Il mio velivolo non è in elenco. Posso utilizzare comunque l'app?</summary><p>Sì. Puoi inserirlo manualmente con i dati del relativo manuale di volo.</p></details>
+   <details><summary>I valori preimpostati sono affidabili?</summary><p>Vanno considerati un punto di partenza. Due velivoli dello stesso modello possono presentare masse e dati differenti: occorre confermarli con il manuale e la pesata del proprio.</p></details>
+   <details><summary>È utilizzabile offline?</summary><p>Calcoli e aeroporti sono sempre disponibili, così come la carta VFR una volta scaricata. La mappa Apple di sfondo può richiedere la connessione, necessaria anche per METAR e TAF, per il download della carta e per la sincronizzazione con iCloud.</p></details>
+   <details><summary>Le frequenze degli aeroporti sono aggiornate?</summary><p>Potrebbero non esserlo. Prima del volo vanno verificate sulle pubblicazioni aeronautiche in vigore.</p></details>
+   <details><summary>L'app scarica i NOTAM?</summary><p>No, è il pilota a incollarli. L'app li seleziona in base a rotta e orario. Quelli scartati restano nell'elenco «esclusi dal filtro», con la relativa motivazione, e sono consultabili in ogni momento.</p></details>
+   <details><summary>Come vengono trattati i miei dati?</summary><p>Restano sul tuo dispositivo e, se la sincronizzazione è attiva, nel tuo iCloud privato. Noi non li riceviamo. Per i dettagli si rimanda all'<a href="privacy.html">informativa sulla privacy</a>.</p></details>
+   <details><summary>Il semaforo verde autorizza il volo?</summary><p>No. Indica che l'app non ha rilevato criticità nei dati a sua disposizione, ma non costituisce un'autorizzazione: occorre consultare il manuale e le informazioni in vigore. La decisione spetta a te.</p></details>
+   <details><summary>Il libretto dell'app ha valore ufficiale?</summary><p>No. Consente di tenere il computo delle ore e di averlo sempre con sé. Anche i requisiti hanno valore di promemoria e sono calcolati soltanto sui voli registrati nell'app.</p></details>
+   <details><summary>Sostituisce il manuale di volo?</summary><p>No. È un ausilio alla preparazione del volo: fanno fede il manuale e le informazioni aeronautiche in vigore. Ogni decisione spetta al pilota in comando.</p></details>
   </div>
  </div>
 </section>
@@ -324,13 +332,13 @@ footer .links a{color:#dbe6f3;text-decoration:none;min-height:36px;display:inlin
 <section class="band" id="contatti" style="background:linear-gradient(180deg,var(--sky),#0a2250)">
  <div class="in" id="scarica">
   <div class="kicker">Contatti</div>
-  <h2>Scrivici.</h2>
-  <p class="lead">Per segnalare un errore, proporre un aereo da aggiungere o sapere quando esce l'app.</p>
+  <h2>Contattaci.</h2>
+  <p class="lead">Per segnalare un'inesattezza, proporre un velivolo da aggiungere o ricevere notizia dell'uscita dell'app.</p>
   <div class="contacts">
    <div class="ct"><span>Email</span><b><a href="mailto:aviolabstudio@gmail.com">aviolabstudio@gmail.com</a></b></div>
   </div>
   <div class="cta" style="margin-top:34px">
-   <a class="btn gold" href="mailto:aviolabstudio@gmail.com?subject=AvioKit%3A%20avvisatemi%20quando%20%C3%A8%20pronta">Avvisami quando è pronta</a>
+   <a class="btn gold" href="mailto:aviolabstudio@gmail.com?subject=AvioKit%3A%20avviso%20di%20uscita">Avvisami al lancio</a>
   </div>
  </div>
 </section>
@@ -339,10 +347,10 @@ footer .links a{color:#dbe6f3;text-decoration:none;min-height:36px;display:inlin
  <div class="in">
   <div>
    <a class="brand" href="#top"><img src="img/logo.webp" alt="" width="42" height="42"><span>AvioKit <small>© 2026 AvioLab Studio</small></span></a>
-   <p class="disc">AvioKit aiuta a preparare il volo e non sostituisce il manuale di volo né le informazioni aeronautiche in vigore. Non è un'app ufficiale e non è affiliata né approvata da alcun ente. La decisione resta al pilota in comando. I nomi degli aerei sono marchi dei rispettivi titolari.</p>
+   <p class="disc">AvioKit è un ausilio alla preparazione del volo e non sostituisce il manuale di volo né le informazioni aeronautiche in vigore. Non è un'app ufficiale e non è affiliata né approvata da alcun ente. Ogni decisione spetta al pilota in comando. I nomi dei velivoli sono marchi dei rispettivi titolari.</p>
   </div>
   <div class="links">
-   <a href="#app">L'app</a><a href="#aerei">Aerei</a><a href="#faq">Domande frequenti</a><a href="#contatti">Contatti</a><a href="../index.html">Tutte le app di AvioLab Studio</a><a href="privacy.html">Privacy</a><a href="assistenza.html">Assistenza</a><a href="condizioni.html">Condizioni d'uso</a>
+   <a href="#app">L'app</a><a href="#aerei">Velivoli</a><a href="#faq">Domande frequenti</a><a href="#contatti">Contatti</a><a href="../index.html">Tutte le app di AvioLab Studio</a><a href="privacy.html">Privacy</a><a href="assistenza.html">Assistenza</a><a href="condizioni.html">Condizioni d'uso</a>
   </div>
  </div>
 </footer>

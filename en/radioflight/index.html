@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>RadioFlight · AvioLab Studio</title>
+<meta name="description" content="RadioFlight is an aviation radiotelephony simulator for iPhone: 13 scenarios in Italian and English for VDS and PPL students and pilots.">
+<meta name="theme-color" content="#071a3a">
+<link rel="canonical" href="https://aviolabstudio.github.io/en/radioflight/">
+<link rel="alternate" hreflang="it" href="https://aviolabstudio.github.io/radioflight/">
+<link rel="alternate" hreflang="en" href="https://aviolabstudio.github.io/en/radioflight/">
+<link rel="alternate" hreflang="x-default" href="https://aviolabstudio.github.io/en/radioflight/">
+<meta property="og:title" content="RadioFlight">
+<meta property="og:description" content="Aviation radiotelephony simulator for iPhone.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://aviolabstudio.github.io/en/radioflight/">
+<meta property="og:image" content="https://aviolabstudio.github.io/radioflight/img/logo.webp">
+<link rel="icon" type="image/png" href="../../radioflight/img/favicon.png">
+<link rel="apple-touch-icon" href="../../radioflight/img/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Saira:ital,wght@0,600;0,700;0,800;1,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--sky:#071a3a;--sky2:#0b2a5c;--azz:#56b6f0;--gold:#d9b25c;--gold2:#f3d58c;--ink:#f3f7fc;--mut:#d3dfef;--line:rgba(255,255,255,.12);--green:#1d9a52;--red:#d8343c}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+html{background:var(--sky)}
+body{margin:0;color:var(--ink);font:16.5px/1.6 Inter,-apple-system,"Segoe UI",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Saira,"Arial Narrow",system-ui,sans-serif;line-height:1.05;margin:0}
+h1{font-size:clamp(40px,6.6vw,72px);font-style:italic;font-weight:800;letter-spacing:-.01em}
+h2{font-size:clamp(30px,4.2vw,46px);font-weight:800;font-style:italic}
+h3{font-size:24px;font-weight:800;font-style:italic}
+p{margin:.5em 0}
+a{color:var(--azz)}
+img{max-width:100%;display:block}
+.in{max-width:1180px;margin:0 auto}
+.band{padding-block:clamp(56px,8vw,110px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.lead{font-size:clamp(17px,1.6vw,20px);color:var(--mut);max-width:60ch}
+.kicker{color:var(--gold2);font-weight:700;font-size:15px;margin-bottom:12px;display:flex;align-items:center;gap:10px}
+.kicker:before{content:"";width:34px;height:4px;border-radius:2px;background:linear-gradient(90deg,var(--green) 33%,#fff 33% 66%,var(--red) 66%)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:12px 22px;border-radius:14px;font-weight:700;text-decoration:none;font-size:16px;border:1px solid transparent;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.gold{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#1d1503;box-shadow:0 8px 24px rgba(217,178,92,.35)}
+.btn.line{border-color:rgba(255,255,255,.35);color:#fff;background:rgba(255,255,255,.06)}
+:focus-visible{outline:3px solid var(--gold2);outline-offset:3px}
+
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rgba(7,26,58,.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+body:before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--sky);z-index:21}
+header .in{display:flex;align-items:center;gap:18px;min-height:68px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;font-family:Saira,sans-serif;font-weight:800;font-style:italic;font-size:20px;line-height:1}
+.brand img{width:46px;height:46px;flex:none}
+.brand small{display:block;font-size:12px;font-style:normal;font-weight:600;color:var(--gold);letter-spacing:.02em;margin-top:3px}
+nav.menu{display:flex;gap:4px;margin-left:auto}
+nav.menu a{color:#dbe6f3;text-decoration:none;font-weight:600;font-size:15px;padding:10px 12px;border-radius:10px;min-height:44px;display:flex;align-items:center}
+nav.menu a:hover{background:rgba(255,255,255,.08)}
+
+.contacts{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;margin-top:36px;max-width:520px}
+@media(max-width:700px){.contacts{grid-template-columns:minmax(0,1fr)}}
+.ct{background:#0b2554;border:1px solid var(--line);border-radius:18px;padding:22px;display:grid;gap:4px}
+.ct span{color:var(--mut);font-size:14px}
+.ct b{font-size:18px;overflow-wrap:anywhere}
+.ct .todo{color:#ffcf7a;font-weight:600}
+.ct a{color:#fff;text-decoration:none}
+
+footer{background:#04112a;border-top:1px solid var(--line);padding-block:44px calc(44px + env(safe-area-inset-bottom,0px));padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));color:var(--mut);font-size:14.5px}
+footer .in{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:space-between;align-items:center}
+footer .links{display:flex;flex-wrap:wrap;gap:6px 18px}
+footer .links a{color:#dbe6f3;text-decoration:none;min-height:36px;display:inline-flex;align-items:center}
+@media(max-width:640px){nav.menu a:not(:last-child){display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+
+.brand img{border-radius:11px}
+.hero{background:radial-gradient(circle at 78% 40%,#124a9c 0%,#0b2a5c 48%,var(--sky) 100%)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(28px,5vw,70px);align-items:center}
+.hero h1 span{display:block;color:var(--gold2)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.pill{display:inline-block;padding:4px 12px;border-radius:999px;font-size:13px;font-weight:700;background:rgba(255,255,255,.12);color:#dbe6f3;margin-bottom:18px}
+.logo{width:100%;max-width:360px;height:auto;margin:0 auto;border-radius:22%;box-shadow:0 24px 50px rgba(0,0,0,.45)}
+.note{font-size:14px;color:var(--mut);margin-top:16px}
+@media(max-width:860px){.hero .in{grid-template-columns:minmax(0,1fr)}.logo{max-width:240px}}
+
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,48px);margin-top:44px}
+.steps figure{margin:0}
+.phone{width:min(260px,72vw);margin:0 auto 24px;border-radius:38px;padding:8px;background:linear-gradient(145deg,#3d4756,#11161d);box-shadow:0 30px 60px rgba(0,0,0,.5)}
+.phone img{width:100%;height:auto;border-radius:31px}
+.steps figcaption{max-width:320px;margin:0 auto}
+.steps p{color:var(--mut)}
+@media(max-width:820px){.steps{grid-template-columns:minmax(0,1fr);gap:52px}}
+
+.alt{background:#0a2250}
+.groups{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:40px}
+.group{background:linear-gradient(180deg,#0e2d63,#0a2250);border:1px solid var(--line);border-radius:20px;padding:24px}
+.group h3{color:var(--gold2)}
+.group ul{margin:14px 0 0;padding-left:20px;color:#dbe6f3}
+.group li{margin:6px 0}
+.group p{color:#dbe6f3}
+.group .price{font:800 italic 34px/1.1 Saira,sans-serif;color:#fff;margin:14px 0 6px}
+.refs{margin-top:32px;max-width:75ch;color:var(--mut);font-size:16px}
+.refs ul{margin:10px 0 14px;padding-left:20px}
+.refs li{margin:8px 0}
+.refs a{color:#dbe6f3}
+.price small{font:500 15px Inter,sans-serif;color:var(--mut)}
+@media(max-width:820px){.groups{grid-template-columns:minmax(0,1fr)}}
+.info{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,5vw,70px)}
+.info h2{font-size:clamp(26px,3vw,36px)}
+.info p{color:var(--mut);max-width:60ch}
+@media(max-width:820px){.info{grid-template-columns:minmax(0,1fr)}}
+.hero .note{color:#eef5fc;text-shadow:0 1px 3px rgba(7,26,58,.75)}
+@media(max-width:480px){header nav.menu:not([id]){display:none}nav.menu:not([id])+.lang{margin-left:auto}}
+.lang{flex:none;color:#dbe6f3;text-decoration:none;font-weight:700;font-size:14px;min-width:44px;min-height:44px;border:1px solid var(--line);border-radius:12px;display:grid;place-items:center;padding:0 10px}
+.lang:hover{background:rgba(255,255,255,.08)}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="in">
+  <a class="brand" href="#top"><img src="../../radioflight/img/logo.webp" alt="" width="46" height="46"><span>RadioFlight™ <small>Aviation radiotelephony</small></span></a>
+  <nav class="menu" aria-label="Sections">
+   <a href="#app">The app</a><a href="#scenari">Scenarios</a><a href="#prezzi">Pricing</a><a href="#contatti">Contact</a><a href="../index.html">AvioLab Studio</a>
+  </nav>
+  <a class="lang" href="../../radioflight/index.html" hreflang="it" lang="it" aria-label="Versione italiana">IT</a>
+ </div>
+</header>
+
+<section class="hero band" id="top">
+ <div class="in">
+  <div>
+   <span class="pill">Coming soon in Italy</span>
+   <h1>You learn the radio <span>by using it.</span></h1>
+   <p class="lead">RadioFlight is a radio communication simulator for iPhone, for VDS and PPL students and pilots. You are the pilot and you transmit into the microphone; the app replies as the tower, the AFIS unit or other traffic, in Italian or English.</p>
+   <div class="cta">
+    <a class="btn gold" href="mailto:aviolabstudio@gmail.com?subject=RadioFlight%3A%20let%20me%20know%20when%20it%20is%20out%20in%20Italy">Notify me at launch</a>
+    <a class="btn line" href="#app">See how it works</a>
+   </div>
+   <p class="note">This is not an official app: it is not affiliated with or approved by any authority.</p>
+  </div>
+  <img class="logo" src="../../radioflight/img/logo.webp" alt="RadioFlight logo: a light aircraft, a headset with microphone and a control tower" width="512" height="512">
+ </div>
+</section>
+
+<section class="band" id="app">
+ <div class="in">
+  <div class="kicker">The app</div>
+  <h2>How it works.</h2>
+  <p class="lead">This is not a multiple-choice quiz: you make the calls aloud, one after another, as you would in flight. The screenshots show the Italian version.</p>
+  <div class="steps">
+   <figure>
+    <div class="phone"><img src="../../radioflight/img/app-scenari.webp" alt="The list of scenarios, with a choice of Italian or English" width="620" height="1348" loading="lazy"></div>
+    <figcaption><h3>Choose the scenario</h3><p>With no tower, with AFIS or with a control tower. Every scenario is available in both languages.</p></figcaption>
+   </figure>
+   <figure>
+    <div class="phone"><img src="../../radioflight/img/app-simulatore.webp" alt="The simulator with the frequency, the position in the circuit and the transmit button" width="620" height="1348" loading="lazy"></div>
+    <figcaption><h3>Press and transmit</h3><p>The app tells you where the aircraft is. Hold down the button, make your call and listen to the reply.</p></figcaption>
+   </figure>
+   <figure>
+    <div class="phone"><img src="../../radioflight/img/app-correzione.webp" alt="The final debrief, with the correct calls and the button to repeat the step that needs work" width="620" height="1348" loading="lazy"></div>
+    <figcaption><h3>Review your mistakes</h3><p>At the end you see what was missing or wrong, readbacks included, and you repeat only the steps that need work.</p></figcaption>
+   </figure>
+  </div>
+ </div>
+</section>
+
+<section class="band alt" id="scenari">
+ <div class="in">
+  <div class="kicker">Scenarios</div>
+  <h2>13 scenarios, two languages.</h2>
+  <p class="lead">Scenarios and menus are available in Italian and English. They follow the ENAC rules in force in Italy: phraseology may differ in other countries. Aerodromes, airfields and call signs are fictional.</p>
+  <div class="groups">
+   <div class="group"><h3>Circuit and aerodrome</h3><ul>
+    <li>Circuit at an uncontrolled airfield</li><li>Aerodrome with AFIS</li><li>Departure from a controlled aerodrome</li><li>Approach to a controlled aerodrome</li><li>Approach with a go-around</li></ul></div>
+   <div class="group"><h3>En route</h3><ul>
+    <li>Local flight and CTR crossing</li><li>VFR navigation with a flight plan</li><li>Uncertain position and deteriorating weather</li></ul></div>
+   <div class="group"><h3>Abnormal situations and emergencies</h3><ul>
+    <li>Unexpected situations with the tower</li><li>Take-off cancelled by the tower</li><li>Radio failure on arrival</li><li>From PAN PAN to MAYDAY</li><li>MAYDAY cancelled</li></ul></div>
+  </div>
+  <div class="refs">
+   <h3>ENAC references</h3>
+   <ul>
+    <li><a href="https://www.enac.gov.it/la-normativa/normativa-enac/regolamento-regole-dellaria-italia-ed-4-rev-4" target="_blank" rel="noopener">“Regole dell'aria Italia” regulation (RAIT), Ed. 4 Rev. 4</a>: phraseology in Italian and English (Annex A).</li>
+    <li><a href="https://www.enac.gov.it/nuove-procedure-di-avaria-delle-comunicazioni-radio-rcf-in-vigore-dal-01-05-2025/" target="_blank" rel="noopener">AIC A 01/25</a>: radio failure procedures, in force since 1 May 2025.</li>
+    <li><a href="https://www.enac.gov.it/sicurezza-aerea/safety-promotion/enac-spl-safety-promotion-leaflet/spl-20-utilizzo-di-aviosuperfici" target="_blank" rel="noopener">SPL-20 Rev. 2, “Utilizzo di Aviosuperfici”</a>: information leaflet, for position reports at uncontrolled airfields.</li>
+   </ul>
+   <p>RadioFlight is an independent app: it is not affiliated with ENAC, the Italian civil aviation authority, nor approved by it. The original documents, in Italian, always prevail.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="prezzi">
+ <div class="in">
+  <div class="kicker">Pricing</div>
+  <h2>Try it first, then subscribe.</h2>
+  <p class="lead">The app will be free to download, and the trial costs nothing.</p>
+  <div class="groups">
+   <div class="group"><h3>Free trial</h3><p class="price">€0</p><p>A single radio call, in a scenario of your choice.</p></div>
+   <div class="group"><h3>Premium monthly</h3><p class="price">€4.99 <small>a month</small></p><p>All the scenarios, in Italian and English.</p></div>
+   <div class="group"><h3>Premium annual</h3><p class="price">€29.99 <small>a year</small></p><p>The same content as the monthly plan.</p></div>
+  </div>
+  <p class="note">New scenarios are added every 6 months and are included in the subscription. Prices are for Italy: in other countries, the price shown on the App Store applies. The subscription renews automatically and can be cancelled in your Apple Account settings, at least 24 hours before it expires.</p>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="in info">
+  <div>
+   <h2>A practice tool.</h2>
+   <p>RadioFlight does not replace your course, your instructor or the regulations in force, and does not issue language proficiency endorsements. The example calls were written for the app and are not official phrases. Do not use it in flight.</p>
+  </div>
+  <div>
+   <h2>Your voice.</h2>
+   <p>The app uses the microphone only while you hold down the button. If the iPhone can transcribe by itself, the audio stays on the device; otherwise it is processed by Apple's servers. We do not receive the audio and keep no voice recordings. No account is required.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band alt" id="contatti">
+ <div class="in">
+  <div class="kicker">Contact</div>
+  <h2>Get in touch.</h2>
+  <p class="lead">For questions about the app, to report an inaccuracy or to suggest a scenario.</p>
+  <div class="contacts">
+   <div class="ct"><span>Email</span><b><a href="mailto:aviolabstudio@gmail.com?subject=RadioFlight">aviolabstudio@gmail.com</a></b></div>
+  </div>
+ </div>
+</section>
+
+<footer>
+ <div class="in">
+  <span>© 2026 AvioLab Studio</span>
+  <div class="links">
+   <a href="../index.html">All AvioLab Studio apps</a><a href="../../radioflight/privacy.html#en">Privacy</a><a href="../../radioflight/privacy.html#support">Support</a><a href="../../radioflight/privacy.html#notices">Important notices</a><a href="#contatti">Contact</a>
+  </div>
+ </div>
+</footer>
+</body>
+</html>
