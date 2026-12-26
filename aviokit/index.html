@@ -114,7 +114,8 @@ header .btn{white-space:nowrap;min-height:44px;padding:8px 16px;font-size:14.5px
 .tablets figure{margin:0}
 .tablet{border-radius:24px;padding:12px;background:linear-gradient(145deg,#3d4756,#11161d);box-shadow:0 30px 60px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.25)}
 .tablet img{display:block;width:100%;height:auto;border-radius:14px}
-@media(max-width:760px){.tablets{grid-template-columns:minmax(0,1fr)}}
+.tablets figure:last-child:nth-child(odd){grid-column:1/-1;width:calc(50% - 13px);margin:0 auto}
+@media(max-width:760px){.tablets figure:last-child:nth-child(odd){width:100%}.tablets{grid-template-columns:minmax(0,1fr)}}
 /* sezione chiara: esame e materie */
 .light{background:var(--paper);color:var(--pink)}
 .light .lead{color:#40536e}
@@ -260,7 +261,6 @@ footer .links a{color:#dbe6f3;text-decoration:none;min-height:36px;display:inlin
   </div>
   <div class="tablets" aria-label="Schermate su iPad, dati di esempio">
    <figure><div class="tablet"><img src="img/ipad-centraggio.webp" alt="Massa e baricentro su iPad, con il grafico dell'inviluppo" loading="lazy" width="1200" height="950"></div><figcaption>Il carico, gli strumenti e l'inviluppo</figcaption></figure>
-   <figure><div class="tablet"><img src="img/ipad-rotta.webp" alt="La rotta su iPad, con i punti, il navlog e lo schema" loading="lazy" width="1200" height="950"></div><figcaption>La rotta con il navlog</figcaption></figure>
    <figure><div class="tablet"><img src="img/ipad-meteo.webp" alt="METAR e TAF su iPad, spiegati in italiano sopra il testo originale" loading="lazy" width="1200" height="752"></div><figcaption>METAR e TAF, con il testo originale</figcaption></figure>
    <figure><div class="tablet"><img src="img/ipad-piste.webp" alt="Le prestazioni su iPad, con pista, meteo e distanza di decollo" loading="lazy" width="1200" height="797"></div><figcaption>La pista e la distanza di decollo</figcaption></figure>
   </div>
@@ -298,7 +298,7 @@ footer .links a{color:#dbe6f3;text-decoration:none;min-height:36px;display:inlin
    <details><summary>Su quali dispositivi funziona?</summary><p>Su iPhone e iPad con iOS o iPadOS 17 o successivi.</p></details>
    <details><summary>Il mio aereo non c'è. Posso usarla lo stesso?</summary><p>Sì. Lo aggiungi a mano con i dati del suo manuale di volo.</p></details>
    <details><summary>Posso fidarmi dei valori già inseriti?</summary><p>Prendili come punto di partenza. Due aerei dello stesso modello possono avere pesi e dati diversi, quindi confermali con il manuale e la pesata del tuo.</p></details>
-   <details><summary>Funziona senza connessione?</summary><p>I calcoli e gli aeroporti sì. La rete serve per scaricare METAR e TAF e per la sincronizzazione con iCloud.</p></details>
+   <details><summary>Funziona senza connessione?</summary><p>I calcoli e gli aeroporti sì. La rete serve per quello che l'app scarica, come METAR e TAF, e per la sincronizzazione con iCloud.</p></details>
    <details><summary>Le frequenze degli aeroporti sono aggiornate?</summary><p>Possono non esserlo. Prima del volo controllale sulle pubblicazioni aeronautiche in vigore.</p></details>
    <details><summary>L'app scarica i NOTAM?</summary><p>No, li incolli tu. L'app li separa per rotta e orario. Quelli esclusi restano nell'elenco «esclusi dal filtro», con il motivo, e li puoi riaprire quando vuoi.</p></details>
    <details><summary>Che fine fanno i miei dati?</summary><p>Restano sul tuo dispositivo e, se la sincronizzazione è attiva, nel tuo iCloud privato. Noi non li riceviamo. I dettagli sono nella <a href="privacy.html">privacy</a>.</p></details>
