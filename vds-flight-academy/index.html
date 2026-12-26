@@ -272,7 +272,7 @@ footer .links a{color:#dbe6f3;text-decoration:none;min-height:36px;display:inlin
  <div class="in">
   <div class="kicker">Esame</div>
   <h2>È fatta per l'esame italiano.</h2>
-  <p class="lead">L'app segue il programma di teoria dell'attestato VDS italiano. Puoi studiarla in italiano o in inglese: cambia la lingua, l'esame resta lo stesso.</p>
+  <p class="lead">Le domande riguardano gli argomenti del programma d'esame VDS italiano. L'app è indipendente e non ufficiale. Puoi studiare in italiano o in inglese: cambia la lingua, l'esame resta lo stesso.</p>
   <h3 style="margin-top:40px;color:var(--pink)">Le dieci materie dell'app</h3>
   <div class="subj" id="subj"></div>
  </div>
@@ -288,7 +288,7 @@ footer .links a{color:#dbe6f3;text-decoration:none;min-height:36px;display:inlin
     <div><b>1</b><span>Leggi la lezione e fai le domande di quella materia.</span></div>
     <div><b>2</b><span>Continua con l'allenamento: prima arrivano le domande mai viste, poi quelle sbagliate.</span></div>
     <div><b>3</b><span>Rifai gli errori quando l'app te li ripropone.</span></div>
-    <div><b>4</b><span>Quando Flight Readiness supera 85 e hai passato tre simulazioni, per l'app sei pronto al check.</span></div>
+    <div><b>4</b><span>Quando Flight Readiness arriva almeno a 85 e hai superato le ultime tre simulazioni, ottieni il distintivo «Pronto per l'esame».</span></div>
    </div>
   </div>
   <svg class="gauge" viewBox="0 0 400 400" role="img" aria-label="Strumento Flight Readiness all'85 per cento">
@@ -388,8 +388,8 @@ const svg=k=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-
 
 const F=[
  ['book','Lezioni per materia','Un riassunto della teoria. Da lì passi alle domande della stessa materia.'],
- ['plane','Allenamento e quiz rapido','20 domande alla volta, a cominciare da quelle mai viste. Se hai poco tempo, il quiz rapido ne ha 10 da tutte le materie.'],
- ['clip','Simulazione d\'esame a tempo','70 domande con il tempo che scorre. Ogni prova resta nel diario, così puoi confrontarle.'],
+ ['plane','Allenamento e quiz rapido','20 domande alla volta, scelte prima tra quelle mai viste. Se hai poco tempo, il quiz rapido ne ha 10, da tutte le materie.'],
+ ['clip','Simulazione d\'esame a tempo','70 domande con il tempo che scorre. Le ultime prove restano nel diario, così puoi confrontarle.'],
  ['redo','Recupero degli errori','Le domande sbagliate ricompaiono a intervalli, finché non le sai.']
 ];
 document.getElementById('flist').innerHTML=F.map(f=>`<li><i>${svg(f[0])}</i><div><b>${f[1]}</b><span>${f[2]}</span></div></li>`).join('');
@@ -398,8 +398,8 @@ const T=[
  ['gauge','Flight Readiness','Un indicatore da 0 a 100 che si muove man mano che studi. Si parte da «allievo a terra» e si arriva a «pronto al check».'],
  ['chart','Statistiche e pannello spie','Una spia per materia: verde se è pronta, ambra se va consolidata, rossa se è da ripassare.'],
  ['wind','Biblioteca e strumenti','Triangolo del vento, decodifica dei METAR, formule, conversioni, strumenti di bordo e un glossario.'],
- ['medal','Distintivi dorati','Se ne guadagna uno a ogni traguardo. Il primo è quello del decollo, l\'ultimo «Pronto per l\'esame».'],
- ['chat','Tutor con intelligenza artificiale','Non c\'è ancora, arriverà su iPhone. Potrai chiedergli una spiegazione o farti interrogare sugli argomenti che stai studiando.'],
+ ['medal','Distintivi dorati','Sono sette, uno per ogni traguardo. Il primo è «Allievo pilota», l\'ultimo «Pronto per l\'esame».'],
+ ['chat','Risposte spiegate','Dopo ogni domanda di studio leggi perché quella risposta è giusta. La spiegazione c\'è per tutte le domande.'],
  ['globe','Italiano e inglese','Domande, lezioni e glossario si possono leggere in tutte e due le lingue.']
 ];
 document.getElementById('tools').innerHTML=T.map(t=>`<div class="card"><i>${svg(t[0])}</i><h3>${t[1]}</h3><p>${t[2]}</p></div>`).join('');
@@ -409,9 +409,9 @@ document.getElementById('subj').innerHTML=['Aerodinamica','Meteorologia','Tecnic
 const Q=[
  ['L\'app è ufficiale?','No. Non è affiliata né approvata da alcun ente. Per l\'esame segui le indicazioni della tua scuola e le norme in vigore.'],
  ['Le domande sono quelle dell\'esame vero?','No, sono domande per studiare. Coprono le dieci materie dell\'app, ma all\'esame le domande possono essere diverse.'],
- ['Come funziona la simulazione?','Rispondi a 70 domande a tempo, prese dalle dieci materie in proporzione. Sei promosso con al massimo 7 errori, e ogni prova resta nel diario.'],
- ['L\'app raccoglie i miei dati?','No, non raccoglie dati personali. Non serve un account, non ci sono pubblicità né tracciamento, e i progressi restano salvati solo sul tuo dispositivo.'],
- ['Funziona senza connessione?','Sì. Domande, lezioni e immagini sono dentro l\'app, quindi puoi studiare anche dove il telefono non prende.'],
+ ['Come funziona la simulazione?','Rispondi a 70 domande a tempo, prese dalle dieci materie in proporzione. Sei promosso con al massimo 7 errori, e le ultime prove restano nel diario.'],
+ ['L\'app raccoglie i miei dati?','No, non raccoglie dati personali. Non serve un account, non ci sono pubblicità né tracciamento. I progressi restano salvati sul tuo dispositivo.'],
+ ['Funziona senza connessione?','Sì. Domande e lezioni sono dentro l\'app, quindi puoi studiare anche dove il telefono non prende.'],
  ['Posso usarla per l\'esame in un altro paese?','No, l\'app è fatta solo per l\'esame VDS italiano. L\'inglese serve a chi preferisce studiare in quella lingua.'],
  ['Sostituisce la scuola di volo?','No. Serve per studiare e ripassare. Per l\'esame e per il volo il riferimento restano il corso, l\'istruttore e i testi normativi in vigore.']
 ];
