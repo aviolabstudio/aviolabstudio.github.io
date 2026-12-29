@@ -132,11 +132,7 @@ header .btn{white-space:nowrap;min-height:44px;padding:8px 16px;font-size:14.5px
 .steps b{font-family:Saira,sans-serif;font-style:italic;font-weight:800;font-size:28px;color:var(--gold2);min-width:2.2ch}
 @media(max-width:860px){.sim{grid-template-columns:minmax(0,1fr)}}
 
-/* scuole e chi siamo */
-.school{background:linear-gradient(120deg,#0b2a5c,#123f86 60%,#0b2a5c);border-radius:28px;padding:clamp(28px,5vw,56px);display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:30px;align-items:center;border:1px solid rgba(217,178,92,.35);position:relative;overflow:hidden}
-.school ul{margin:16px 0 0;padding-left:20px;color:#dbe6f3}
-.school li{margin:6px 0}
-@media(max-width:860px){.school{grid-template-columns:minmax(0,1fr)}}
+/* chi siamo */
 .about{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(30px,5vw,70px);align-items:center}
 .patch{aspect-ratio:1;max-width:340px;width:100%;height:auto;margin:0 auto;border-radius:32px}
 @media(max-width:860px){.about{grid-template-columns:minmax(0,1fr)}}
@@ -187,7 +183,7 @@ footer .links a{color:#dbe6f3;text-decoration:none;min-height:36px;display:inlin
   <a class="home" href="../index.html" aria-label="AvioLab Studio home page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8M5.5 9.5V20h13V9.5M10 20v-6h4v6"/></svg>Home</a>
   <button id="mbtn" aria-label="Open the menu" aria-expanded="false" aria-controls="menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   <nav class="menu" id="menu" aria-label="Sections">
-   <a href="#app">The app</a><a href="#esami">Exam</a><a href="#simulazione">Mock exam</a><a href="#scuole">Flight schools</a><a href="#chi-siamo">About us</a><a href="#faq">FAQ</a><a href="#contatti">Contact</a><a href="../index.html">AvioLab Studio</a>
+   <a href="#app">The app</a><a href="#esami">Exam</a><a href="#simulazione">Mock exam</a><a href="#chi-siamo">About us</a><a href="#faq">FAQ</a><a href="#contatti">Contact</a><a href="../index.html">AvioLab Studio</a>
   </nav>
   <a class="btn gold" href="#scarica">Coming soon</a>
   <a class="lang" href="../../ppl-flight-academy/index.html" hreflang="it" lang="it" aria-label="Versione italiana">IT</a>
@@ -316,18 +312,6 @@ footer .links a{color:#dbe6f3;text-decoration:none;min-height:36px;display:inlin
  </div>
 </section>
 
-<section class="band" id="scuole" style="padding-top:0">
- <div class="in school">
-  <div>
-   <div class="kicker">Flight schools</div>
-   <h2>For instructors and flight schools.</h2>
-   <p class="lead" style="color:#dbe6f3">The app can work alongside the theory course: students practise on their own, and their statistics show which subjects are worth going over again in class.</p>
-   <ul><li>Questions organised by subject</li><li>Timed mock exam</li><li>Wind triangle, METAR and formulas, useful in class too</li></ul>
-  </div>
-  <div><a class="btn gold" href="mailto:aviolabstudio@gmail.com?subject=PPL%20Flight%20Academy%20for%20my%20flight%20school">Email us</a></div>
- </div>
-</section>
-
 <section class="band" id="chi-siamo" style="background:#0a2250">
  <div class="in about">
   <img class="patch" src="../../img/logo.webp" alt="AvioLab Studio logo" width="720" height="720" loading="lazy">
@@ -352,7 +336,7 @@ footer .links a{color:#dbe6f3;text-decoration:none;min-height:36px;display:inlin
  <div class="in" id="scarica">
   <div class="kicker">Contact</div>
   <h2>Get in touch.</h2>
-  <p class="lead">To report an inaccuracy, tell us about your flight school or hear when the app is released.</p>
+  <p class="lead">To report an inaccuracy or hear when the app is released.</p>
   <div class="contacts">
    <div class="ct"><span>Email</span><b><a href="mailto:aviolabstudio@gmail.com">aviolabstudio@gmail.com</a></b></div>
   </div>
