@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AvioKit: condizioni d'uso / terms of use</title>
 <meta name="description" content="Condizioni d'uso di AvioKit. AvioKit terms of use.">
-<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="icon" type="image/png" href="img/favicon.png?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Saira:ital,wght@1,800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
@@ -25,10 +25,18 @@ h1[lang]{margin-top:0}
 h3{font:700 18px/1.35 Inter,sans-serif;margin:24px 0 4px}
 h3+p{margin-top:0}
 section+section{border-top:2px solid #d5deea;margin-top:56px;padding-top:44px}
+html{scroll-padding-top:86px}
+header{position:sticky;top:0;z-index:20;padding-top:12px;padding-bottom:12px}
+header .in{display:flex;align-items:center;max-width:820px;margin:0 auto}
+header .in>a{margin:0}
+header a.home{flex:none;margin-left:auto;display:flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border:1px solid rgba(255,255,255,.35);border-radius:12px;background:rgba(255,255,255,.08);color:#fff;font:700 14.5px/1 Inter,sans-serif;text-decoration:none}
+header a.home svg{width:19px;height:19px;flex:none}
+header a.home:hover{background:rgba(255,255,255,.16)}
+@media(max-width:600px){header a.home{flex-direction:column;justify-content:center;gap:3px;min-width:46px;min-height:46px;padding:0 6px;font-size:11px}}
 </style>
 </head>
 <body>
-<header><div><img src="img/logo.webp" alt="">AvioKit</div></header>
+<header><div><img src="img/logo.webp?v=2" alt="">AvioKit<a class="home" href="../index.html" aria-label="Home di AvioLab Studio"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8M5.5 9.5V20h13V9.5M10 20v-6h4v6"/></svg>Home</a></div></header>
 <main>
 <section id="it" lang="it">
 <p><a href="#en" lang="en">English</a></p>
@@ -137,5 +145,10 @@ section+section{border-top:2px solid #d5deea;margin-top:56px;padding-top:44px}
 <p>Last updated: 29 December 2026</p>
 </section>
 </main>
+<script>
+const casa=document.querySelector('.home'),en=document.getElementById('en');
+function lingua(){const i=en.getBoundingClientRect().top<innerHeight/2;casa.setAttribute('href',i?'../en/index.html':'../index.html');casa.setAttribute('aria-label',i?'AvioLab Studio home page':'Home di AvioLab Studio')}
+addEventListener('scroll',lingua,{passive:true});addEventListener('resize',lingua);addEventListener('load',lingua);lingua();
+</script>
 </body>
 </html>

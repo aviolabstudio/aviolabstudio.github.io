@@ -53,7 +53,7 @@ nav.menu a{white-space:nowrap;color:#dbe6f3;text-decoration:none;font-weight:600
 nav.menu a:hover{background:rgba(255,255,255,.08)}
 header .btn{white-space:nowrap;min-height:44px;padding:8px 16px;font-size:14.5px}
 #mbtn{display:none;margin-left:auto;width:46px;height:46px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.06);color:#fff}
-@media(max-width:1320px){nav.menu{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:#0a2350;padding:10px max(5vw,16px) 18px;border-bottom:1px solid var(--line)}nav.menu.open{display:flex}#mbtn{display:grid;place-items:center}header .btn{display:none}}
+@media(max-width:1440px){nav.menu{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:#0a2350;padding:10px max(5vw,16px) 18px;border-bottom:1px solid var(--line)}nav.menu.open{display:flex}#mbtn{display:grid;place-items:center}header .btn{display:none}}
 
 /* hero */
 .hero{position:relative;overflow:hidden;background:linear-gradient(180deg,#0a3a86 0%,#1663bf 46%,#5aa6e6 74%,#0b2a5c 74.2%,var(--sky) 100%)}
@@ -171,6 +171,13 @@ footer .links a{color:#dbe6f3;text-decoration:none;min-height:36px;display:inlin
 @media(max-width:480px){header nav.menu:not([id]){display:none}nav.menu:not([id])+.lang{margin-left:auto}}
 .lang{flex:none;color:#dbe6f3;text-decoration:none;font-weight:700;font-size:14px;min-width:44px;min-height:44px;border:1px solid var(--line);border-radius:12px;display:grid;place-items:center;padding:0 10px}
 .lang:hover{background:rgba(255,255,255,.08)}
+.home{flex:none;display:flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border:1px solid rgba(255,255,255,.35);border-radius:12px;background:rgba(255,255,255,.08);color:#fff;font:700 14.5px/1 Inter,sans-serif;text-decoration:none}
+.home svg{width:19px;height:19px;flex:none}
+.home:hover{background:rgba(255,255,255,.16)}
+@media(max-width:1440px){#mbtn{margin-left:0}.home{margin-left:auto}}
+@media(max-width:480px){header .brand small{display:none}}
+@media(min-width:1441px){nav.menu a:last-child{display:none}}
+@media(max-width:600px){header .in{gap:8px}.home{flex-direction:column;justify-content:center;gap:3px;min-width:46px;min-height:46px;padding:0 6px;font-size:11px}}
 </style>
 </head>
 <body>
@@ -178,6 +185,7 @@ footer .links a{color:#dbe6f3;text-decoration:none;min-height:36px;display:inlin
 <header>
  <div class="in">
   <a class="brand" href="#top"><img src="img/logo.webp" alt="" width="42" height="42"><span>VDS Flight Academy <small>Teoria del volo da diporto</small></span></a>
+  <a class="home" href="../index.html" aria-label="Home di AvioLab Studio"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8M5.5 9.5V20h13V9.5M10 20v-6h4v6"/></svg>Home</a>
   <button id="mbtn" aria-label="Apri il menu" aria-expanded="false" aria-controls="menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   <nav class="menu" id="menu" aria-label="Sezioni">
    <a href="#app">L'app</a><a href="#esami">Esame</a><a href="#simulazione">Simulazione</a><a href="#scuole">Scuole di volo</a><a href="#chi-siamo">Chi siamo</a><a href="#faq">Domande</a><a href="#contatti">Contatti</a><a href="../index.html">AvioLab Studio</a>
